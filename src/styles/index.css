@@ -1,0 +1,51 @@
+/* Reset and Base Styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --primary-color: #7B2CBF;
+  --secondary-color: #9D4EDD;
+  --accent-color: #C77DFF;
+  --dark-bg: #240046;
+  --light-bg: #F8F4FF;
+  --text-dark: #333;
+  --text-light: #666;
+  --white: #FFFFFF;
+  --gradient-1: linear-gradient(135deg, #7B2CBF 0%, #9D4EDD 100%);
+  --gradient-2: linear-gradient(135deg, #C77DFF 0%, #E0AAFF 100%);
+  --shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  --shadow-lg: 0 10px 30px rgba(0, 0, 0, 0.15);
+}
+
+body {
+  font-family: 'Montserrat', sans-serif;
+  line-height: 1.6;
+  color: var(--text-dark);
+  background-color: var(--white);
+  overflow-x: hidden;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: 'Cormorant Garamond', serif;
+  font-weight: 600;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+/* Smooth Scrolling */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Selection Color */
+::selection {
+  background-color: var(--secondary-color);
+  color: var(--white);
+}
