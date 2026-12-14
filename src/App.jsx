@@ -17,12 +17,11 @@ import './styles/App.css';
 function AppContent() {
   const location = useLocation();
   const isCheckoutPage = location.pathname === '/checkout';
-  const isProductDetailPage = location.pathname.startsWith('/product/');
 
   return (
     <div className="App">
       <Header />
-      {!isCheckoutPage && !isProductDetailPage && <Cart />}
+      {!isCheckoutPage && <Cart />}
       <main>
         <Routes>
           <Route path="/checkout" element={<Checkout />} />

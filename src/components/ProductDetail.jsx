@@ -18,9 +18,7 @@ const ProductDetail = () => {
   }, [id]);
 
   const handleAddToCart = () => {
-    const item = toCartItem(product, option);
-    addToCart(item);
-    alert(`${item.name} added to cart!`);
+    addToCart(toCartItem(product, option));
   };
 
   const handleEnquire = () => {
