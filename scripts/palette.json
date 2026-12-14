@@ -1,0 +1,62 @@
+{
+  "Amethyst": {
+    "base": "#492c4c",
+    "light": "#643c68",
+    "dark": "#2d1b2f"
+  },
+  "Carnelian": {
+    "base": "#7d1b08",
+    "light": "#ac250b",
+    "dark": "#4d1004"
+  },
+  "Citrine": {
+    "base": "#977340",
+    "light": "#d09e58",
+    "dark": "#5d4727"
+  },
+  "Clear Quartz": {
+    "base": "#7c776a",
+    "light": "#aba492",
+    "dark": "#4c4941"
+  },
+  "Howlite": {
+    "base": "#7a6956",
+    "light": "#a89076",
+    "dark": "#4b4135"
+  },
+  "Labradorite": {
+    "base": "#514f40",
+    "light": "#6f6d58",
+    "dark": "#323027"
+  },
+  "Lapis Lazuli": {
+    "base": "#132256",
+    "light": "#1a2e76",
+    "dark": "#0b1535"
+  },
+  "Moonstone": {
+    "base": "#ada294",
+    "light": "#eedfcc",
+    "dark": "#6b645b"
+  },
+  "Pyrite": {
+    "base": "#6a5534",
+    "light": "#927547",
+    "dark": "#413420"
+  },
+  "Red Jasper": {
+    "base": "#541a13",
+    "light": "#73231a",
+    "dark": "#34100b"
+  },
+  "Rose Quartz": {
+    "base": "#c9a79d",
+    "light": "#ffe6d8",
+    "dark": "#7c6761"
+  },
+  "Selenite": {
+    "base": "#938a7b",
+    "light": "#cabea9",
+    "dark": "#5b554c"
+  }
+}

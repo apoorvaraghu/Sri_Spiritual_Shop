@@ -21,7 +21,7 @@ const Contact = () => {
       id: 2,
       icon: '📧',
       title: 'Email',
-      content: 'info@srispiritualshop.com'
+      content: 'srispiritualshop@gmail.com'
     },
     {
       id: 3,

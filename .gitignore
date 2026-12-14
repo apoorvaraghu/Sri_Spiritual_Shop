@@ -4,3 +4,14 @@ dist
 .env.local
 *.log
 .DS_Store
+
+# Local user store (JSON file persistence)
+server/data/
+
+# Holds wholesale prices — keep out of the repo
+*.xlsx
+
+# Full-size image originals
+assets/originals/
+scripts/forms-backup/
+__pycache__/

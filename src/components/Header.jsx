@@ -1,10 +1,15 @@
 import React, { useState, useEffect } from 'react';
 import { Link } from 'react-router-dom';
+import { useAuth } from '../context/AuthContext';
+import AuthModal from './AuthModal';
 import '../styles/Header.css';
 
 const Header = () => {
   const [scrolled, setScrolled] = useState(false);
   const [activeSection, setActiveSection] = useState('home');
+  const [authMode, setAuthMode] = useState(null); // 'login' | 'signup' | null
+  const [menuOpen, setMenuOpen] = useState(false);
+  const { user, isAuthenticated, logout } = useAuth();
 
   useEffect(() => {
     const handleScroll = () => {
@@ -89,8 +94,48 @@ const Header = () => {
               </a>
             </li>
           </ul>
+
+          <div className="auth-area">
+            {isAuthenticated ? (
+              <div className="user-menu">
+                <button
+                  className="user-trigger"
+                  onClick={() => setMenuOpen((o) => !o)}
+                >
+                  <span className="user-avatar">
+                    {(user.name || user.email).charAt(0).toUpperCase()}
+                  </span>
+                  <span className="user-name">{user.name || user.email.split('@')[0]}</span>
+                </button>
+                {menuOpen && (
+                  <div className="user-dropdown" onMouseLeave={() => setMenuOpen(false)}>
+                    <div className="user-dropdown-email">{user.email}</div>
+                    <button
+                      className="user-dropdown-item"
+                      onClick={() => { setMenuOpen(false); logout(); }}
+                    >
+                      Sign out
+                    </button>
+                  </div>
+                )}
+              </div>
+            ) : (
+              <>
+                <button className="auth-link" onClick={() => setAuthMode('login')}>
+                  Login
+                </button>
+                <button className="auth-btn" onClick={() => setAuthMode('signup')}>
+                  Sign up
+                </button>
+              </>
+            )}
+          </div>
         </div>
       </nav>
+
+      {authMode && (
+        <AuthModal initialMode={authMode} onClose={() => setAuthMode(null)} />
+      )}
     </header>
   );
 };

@@ -1,0 +1,311 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" width="600" height="600" role="img">
+  <defs>
+    <filter id="bgblur" x="-10%" y="-10%" width="120%" height="120%">
+      <feGaussianBlur stdDeviation="13"/>
+    </filter>
+    <linearGradient id="bgsky" x1="0" y1="0" x2="0.2" y2="1">
+      <stop offset="0%" stop-color="#eae3d8"/>
+      <stop offset="60%" stop-color="#ded5c7"/>
+      <stop offset="100%" stop-color="#cfc3b2"/>
+    </linearGradient>
+    <linearGradient id="pedtop" x1="0" y1="0" x2="0.4" y2="1">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#ded8cc" stop-opacity="0.9"/>
+    </linearGradient>
+
+    <linearGradient id="base" x1="0.15" y1="0" x2="0.85" y2="1">
+      <stop offset="0%" stop-color="#db402d"/>
+      <stop offset="34%" stop-color="#b01d0c"/>
+      <stop offset="78%" stop-color="#641006"/>
+      <stop offset="100%" stop-color="#300702"/>
+    </linearGradient>
+    <radialGradient id="orb" cx="0.36" cy="0.30" r="0.78">
+      <stop offset="0%" stop-color="#d29088"/>
+      <stop offset="26%" stop-color="#db402d"/>
+      <stop offset="62%" stop-color="#b01d0c"/>
+      <stop offset="88%" stop-color="#641006"/>
+      <stop offset="100%" stop-color="#300702"/>
+    </radialGradient>
+
+    <!-- Rounds the form WITHOUT covering the texture: transparent through the
+         lit centre, darkening only toward the rim. Painting a second opaque
+         gradient over the stone is what made these look like plastic. -->
+    <radialGradient id="shade" cx="0.36" cy="0.29" r="0.80">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.40"/>
+      <stop offset="22%" stop-color="#ffffff" stop-opacity="0.10"/>
+      <stop offset="46%" stop-color="#300702" stop-opacity="0"/>
+      <stop offset="76%" stop-color="#300702" stop-opacity="0.30"/>
+      <stop offset="93%" stop-color="#300702" stop-opacity="0.66"/>
+      <stop offset="100%" stop-color="#300702" stop-opacity="0.88"/>
+    </radialGradient>
+
+    <!-- Broad cloudy zones: the tonal drift across a real stone. -->
+    <filter id="cloudA" x="0%" y="0%" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.0180"
+                    numOctaves="5" seed="600" result="n"/>
+      <feColorMatrix in="n" type="matrix"
+        values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  2.0 0 0 0 -0.74" result="a"/>
+      <feGaussianBlur in="a" stdDeviation="1.4" result="ab"/>
+      <feComposite in="SourceGraphic" in2="ab" operator="in"/>
+    </filter>
+
+    <!-- Darker counter-zones, offset seed so they do not mirror cloudA. -->
+    <filter id="cloudB" x="0%" y="0%" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.0306"
+                    numOctaves="4" seed="611" result="n"/>
+      <feColorMatrix in="n" type="matrix"
+        values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  2.1 0 0 0 -0.92" result="a"/>
+      <feGaussianBlur in="a" stdDeviation="2.0" result="ab"/>
+      <feComposite in="SourceGraphic" in2="ab" operator="in"/>
+    </filter>
+
+    <!-- Veining / streak: turbulence stretched along one axis. -->
+    <filter id="vein" x="0%" y="0%" width="100%" height="100%">
+      <feTurbulence type="turbulence" baseFrequency="0.0090 0.0990"
+                    numOctaves="3" seed="623" result="n"/>
+      <feColorMatrix in="n" type="matrix"
+        values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  2.2 0 0 0 -1.05" result="a"/>
+      <feGaussianBlur in="a" stdDeviation="0.7" result="ab"/>
+      <feComposite in="SourceGraphic" in2="ab" operator="in"/>
+    </filter>
+
+    <!-- Sparse mineral speckle (the gold pyrite in lapis, etc.). The
+         frequency has to stay low enough that a fleck covers a few pixels;
+         above ~0.2 they fall below a pixel and vanish entirely. -->
+    <filter id="fleck" x="0%" y="0%" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.14"
+                    numOctaves="2" seed="637" result="n"/>
+      <feColorMatrix in="n" type="matrix"
+        values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  4.2 0 0 0 -2.75" result="a"/>
+      <feComposite in="SourceGraphic" in2="a" operator="in"/>
+    </filter>
+
+    <!-- Small pieces (the loose chunks on the tray) span only a fraction of
+         one period of cloudA, so they come out almost flat. These run the
+         same layers at a much higher frequency to restore the detail. -->
+    <filter id="cloudAs" x="0%" y="0%" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.1080"
+                    numOctaves="4" seed="671" result="n"/>
+      <feColorMatrix in="n" type="matrix"
+        values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  2.0 0 0 0 -0.74" result="a"/>
+      <feGaussianBlur in="a" stdDeviation="0.5" result="ab"/>
+      <feComposite in="SourceGraphic" in2="ab" operator="in"/>
+    </filter>
+    <filter id="cloudBs" x="0%" y="0%" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.1800"
+                    numOctaves="3" seed="683" result="n"/>
+      <feColorMatrix in="n" type="matrix"
+        values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  2.1 0 0 0 -0.92" result="a"/>
+      <feGaussianBlur in="a" stdDeviation="0.7" result="ab"/>
+      <feComposite in="SourceGraphic" in2="ab" operator="in"/>
+    </filter>
+
+    <filter id="soft" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="14"/>
+    </filter>
+
+    <!-- Overall grain so flat areas are never perfectly smooth. -->
+    <filter id="grain" x="0%" y="0%" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.42"
+                    numOctaves="2" seed="653" result="n"/>
+      <feColorMatrix in="n" type="matrix"
+        values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0.7 0 0 0 -0.32" result="a"/>
+      <feComposite in="SourceGraphic" in2="a" operator="in"/>
+    </filter>
+
+    <radialGradient id="sheen" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.92"/>
+      <stop offset="45%" stop-color="#ffffff" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="cast" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0%" stop-color="#6d5a45" stop-opacity="0.50"/>
+      <stop offset="60%" stop-color="#6d5a45" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#6d5a45" stop-opacity="0"/>
+    </radialGradient>
+    <!-- Soft left-to-right falloff for rounded forms. Butting two half-paths
+         together instead leaves a hard seam down the middle, which on a
+         cabochon reads as a drawing rather than a polished dome. -->
+    <linearGradient id="facetSoft" x1="0" y1="0" x2="1" y2="0.18">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.26"/>
+      <stop offset="38%" stop-color="#ffffff" stop-opacity="0.05"/>
+      <stop offset="60%" stop-color="#300702" stop-opacity="0.05"/>
+      <stop offset="100%" stop-color="#300702" stop-opacity="0.34"/>
+    </linearGradient>
+    <linearGradient id="metal" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f6e2b0"/>
+      <stop offset="42%" stop-color="#c9a44c"/>
+      <stop offset="100%" stop-color="#8a6a26"/>
+    </linearGradient>
+    <!-- vein #d29088 / fleck #d8c9a8 -->
+  </defs>
+  <rect width="600" height="600" fill="#cfc6bb"/>
+  <g filter="url(#bgblur)">
+    <rect width="600" height="600" fill="url(#bgsky)"/>
+    <rect x="-10" y="0" width="56" height="330" fill="#ffffff" opacity="0.15"/>
+    <rect x="70" y="0" width="37" height="330" fill="#ffffff" opacity="0.07"/>
+    <rect x="118" y="0" width="51" height="330" fill="#ffffff" opacity="0.15"/>
+    <rect x="196" y="0" width="27" height="330" fill="#ffffff" opacity="0.08"/>
+    <rect x="248" y="0" width="37" height="330" fill="#ffffff" opacity="0.17"/>
+    <rect x="304" y="0" width="33" height="330" fill="#ffffff" opacity="0.18"/>
+    <rect x="362" y="0" width="56" height="330" fill="#ffffff" opacity="0.08"/>
+    <rect x="433" y="0" width="36" height="330" fill="#ffffff" opacity="0.18"/>
+    <rect x="489" y="0" width="53" height="330" fill="#ffffff" opacity="0.09"/>
+    <rect x="554" y="0" width="33" height="330" fill="#ffffff" opacity="0.07"/>
+    <rect x="599" y="0" width="46" height="330" fill="#ffffff" opacity="0.16"/>
+    <circle cx="488" cy="117" r="36" fill="#ffffff" opacity="0.24"/>
+    <circle cx="543" cy="186" r="44" fill="#ffffff" opacity="0.16"/>
+    <circle cx="247" cy="28" r="41" fill="#ffffff" opacity="0.11"/>
+    <circle cx="499" cy="167" r="40" fill="#ffffff" opacity="0.17"/>
+    <circle cx="144" cy="89" r="50" fill="#ffffff" opacity="0.17"/>
+    <circle cx="366" cy="100" r="37" fill="#ffffff" opacity="0.12"/>
+    <circle cx="418" cy="156" r="34" fill="#ffffff" opacity="0.15"/>
+    <circle cx="35" cy="219" r="56" fill="#ffffff" opacity="0.16"/>
+    <circle cx="135" cy="13" r="30" fill="#ffffff" opacity="0.11"/>
+    <rect x="0" y="332" width="600" height="104" fill="#a9763f"/>
+    <rect x="0" y="338" width="600" height="1.8" fill="#7d5126" opacity="0.13"/>
+    <rect x="0" y="350" width="600" height="1.5" fill="#7d5126" opacity="0.28"/>
+    <rect x="0" y="362" width="600" height="3.1" fill="#7d5126" opacity="0.24"/>
+    <rect x="0" y="369" width="600" height="1.8" fill="#7d5126" opacity="0.15"/>
+    <rect x="0" y="380" width="600" height="3.9" fill="#7d5126" opacity="0.16"/>
+    <rect x="0" y="388" width="600" height="3.6" fill="#7d5126" opacity="0.27"/>
+    <rect x="0" y="398" width="600" height="2.0" fill="#7d5126" opacity="0.25"/>
+    <rect x="0" y="406" width="600" height="2.3" fill="#7d5126" opacity="0.19"/>
+    <rect x="0" y="414" width="600" height="2.9" fill="#7d5126" opacity="0.29"/>
+    <rect x="0" y="429" width="600" height="2.4" fill="#7d5126" opacity="0.11"/>
+    <rect x="0" y="332" width="600" height="14" fill="#8d5f30" opacity="0.60"/>
+    <rect x="0" y="332" width="600" height="104" fill="#ffd9a0" opacity="0.14"/>
+  </g>
+  <!-- marble tray -->
+  <path d="M-6 452 L606 430 L606 600 L-6 600 Z" fill="#f2efe9"/>
+  <path d="M-6 452 L606 430 L606 446 L-6 470 Z" fill="#dcd6cc"/>
+  <path d="M40 496 q120 -14 250 -20" stroke="#dcd6cc" stroke-width="2" fill="none" opacity="0.7"/>
+  <path d="M300 560 q140 -10 300 -26" stroke="#e2ddd3" stroke-width="3" fill="none" opacity="0.6"/>
+  <ellipse cx="300" cy="474" rx="186" ry="34" fill="#6d5a45" opacity="0.20"/>
+  <path d="M150 432 L150 468 a150 30 0 0 0 300 0 L450 432 Z" fill="#e6e1d8"/>
+  <ellipse cx="300" cy="432" rx="150" ry="30" fill="#faf8f4"/>
+  <ellipse cx="300" cy="432" rx="150" ry="30" fill="url(#pedtop)"/>
+  <ellipse cx="194" cy="419" rx="59" ry="13" fill="url(#cast)"/>
+  <g transform="rotate(-15 186 384)">
+  <clipPath id="c100"><path d="M 242.6 384.0 Q 242.6 384.0 235.0 392.3 Q 227.3 400.6 218.8 405.8 Q 210.2 410.9 201.5 419.2 Q 192.9 427.5 181.0 422.8 Q 169.1 418.2 155.5 416.1 Q 142.0 414.0 138.0 403.9 Q 134.0 393.8 137.1 384.6 Q 140.2 375.3 142.6 365.7 Q 145.1 356.2 155.7 350.1 Q 166.3 344.1 179.8 341.1 Q 193.3 338.1 205.4 343.5 Q 217.6 348.8 228.2 355.8 Q 238.9 362.7 240.8 373.3 Z"/></clipPath>
+  <g clip-path="url(#c100)">
+    <rect width="600" height="600" fill="url(#base)"/>
+    <rect width="600" height="600" fill="#d29088" filter="url(#cloudA)" opacity="0.50"/>
+    <rect width="600" height="600" fill="#300702" filter="url(#cloudB)" opacity="0.36"/>
+    <rect width="600" height="600" fill="#d29088" filter="url(#vein)" opacity="0.17"/>
+    <rect width="600" height="600" fill="#d8c9a8" filter="url(#fleck)" opacity="0.10"/>
+    <rect width="600" height="600" fill="#ffffff" filter="url(#grain)" opacity="0.16"/>
+  </g>
+    <ellipse cx="186" cy="384" rx="56" ry="43" fill="url(#shade)" clip-path="url(#c100)"/>
+    <path d="M 242.6 384.0 Q 242.6 384.0 235.0 392.3 Q 227.3 400.6 218.8 405.8 Q 210.2 410.9 201.5 419.2 Q 192.9 427.5 181.0 422.8 Q 169.1 418.2 155.5 416.1 Q 142.0 414.0 138.0 403.9 Q 134.0 393.8 137.1 384.6 Q 140.2 375.3 142.6 365.7 Q 145.1 356.2 155.7 350.1 Q 166.3 344.1 179.8 341.1 Q 193.3 338.1 205.4 343.5 Q 217.6 348.8 228.2 355.8 Q 238.9 362.7 240.8 373.3 Z" fill="none" stroke="#300702" stroke-opacity="0.34" stroke-width="1.5"/>
+    <ellipse cx="171" cy="369" rx="20" ry="11" fill="url(#sheen)"/>
+    <circle cx="167" cy="365" r="4" fill="#ffffff" opacity="0.9"/>
+  </g>
+  <ellipse cx="308" cy="445" rx="65" ry="14" fill="url(#cast)"/>
+  <g transform="rotate(5 300 406)">
+  <clipPath id="c101"><path d="M 349.7 406.0 Q 349.7 406.0 348.7 415.5 Q 347.7 425.0 343.1 436.6 Q 338.5 448.3 322.9 450.1 Q 307.4 452.0 291.7 452.9 Q 276.1 453.9 261.8 447.6 Q 247.5 441.2 249.0 428.3 Q 250.4 415.3 246.9 405.3 Q 243.5 395.4 252.9 388.1 Q 262.3 380.7 269.7 370.4 Q 277.1 360.2 291.7 363.4 Q 306.3 366.7 321.8 365.8 Q 337.4 364.9 344.6 375.1 Q 351.9 385.3 350.8 395.7 Z"/></clipPath>
+  <g clip-path="url(#c101)">
+    <rect width="600" height="600" fill="url(#base)"/>
+    <rect width="600" height="600" fill="#d29088" filter="url(#cloudA)" opacity="0.50"/>
+    <rect width="600" height="600" fill="#300702" filter="url(#cloudB)" opacity="0.36"/>
+    <rect width="600" height="600" fill="#d29088" filter="url(#vein)" opacity="0.17"/>
+    <rect width="600" height="600" fill="#d8c9a8" filter="url(#fleck)" opacity="0.10"/>
+    <rect width="600" height="600" fill="#ffffff" filter="url(#grain)" opacity="0.16"/>
+  </g>
+    <ellipse cx="300" cy="406" rx="62" ry="47" fill="url(#shade)" clip-path="url(#c101)"/>
+    <path d="M 349.7 406.0 Q 349.7 406.0 348.7 415.5 Q 347.7 425.0 343.1 436.6 Q 338.5 448.3 322.9 450.1 Q 307.4 452.0 291.7 452.9 Q 276.1 453.9 261.8 447.6 Q 247.5 441.2 249.0 428.3 Q 250.4 415.3 246.9 405.3 Q 243.5 395.4 252.9 388.1 Q 262.3 380.7 269.7 370.4 Q 277.1 360.2 291.7 363.4 Q 306.3 366.7 321.8 365.8 Q 337.4 364.9 344.6 375.1 Q 351.9 385.3 350.8 395.7 Z" fill="none" stroke="#300702" stroke-opacity="0.34" stroke-width="1.5"/>
+    <ellipse cx="284" cy="389" rx="22" ry="12" fill="url(#sheen)"/>
+    <circle cx="279" cy="385" r="5" fill="#ffffff" opacity="0.9"/>
+  </g>
+  <ellipse cx="422" cy="412" rx="57" ry="12" fill="url(#cast)"/>
+  <g transform="rotate(18 414 378)">
+  <clipPath id="c102"><path d="M 473.5 378.0 Q 473.5 378.0 468.7 388.0 Q 464.0 397.9 455.1 405.7 Q 446.2 413.4 433.6 417.4 Q 420.9 421.4 409.6 415.4 Q 398.3 409.4 389.5 404.9 Q 380.7 400.4 367.6 394.8 Q 354.5 389.1 361.7 379.4 Q 368.9 369.6 369.8 359.2 Q 370.7 348.9 384.1 346.9 Q 397.5 344.9 408.3 345.4 Q 419.1 345.9 432.2 344.7 Q 445.4 343.5 453.2 351.4 Q 461.0 359.3 467.2 368.6 Z"/></clipPath>
+  <g clip-path="url(#c102)">
+    <rect width="600" height="600" fill="url(#base)"/>
+    <rect width="600" height="600" fill="#d29088" filter="url(#cloudA)" opacity="0.50"/>
+    <rect width="600" height="600" fill="#300702" filter="url(#cloudB)" opacity="0.36"/>
+    <rect width="600" height="600" fill="#d29088" filter="url(#vein)" opacity="0.17"/>
+    <rect width="600" height="600" fill="#d8c9a8" filter="url(#fleck)" opacity="0.10"/>
+    <rect width="600" height="600" fill="#ffffff" filter="url(#grain)" opacity="0.16"/>
+  </g>
+    <ellipse cx="414" cy="378" rx="54" ry="41" fill="url(#shade)" clip-path="url(#c102)"/>
+    <path d="M 473.5 378.0 Q 473.5 378.0 468.7 388.0 Q 464.0 397.9 455.1 405.7 Q 446.2 413.4 433.6 417.4 Q 420.9 421.4 409.6 415.4 Q 398.3 409.4 389.5 404.9 Q 380.7 400.4 367.6 394.8 Q 354.5 389.1 361.7 379.4 Q 368.9 369.6 369.8 359.2 Q 370.7 348.9 384.1 346.9 Q 397.5 344.9 408.3 345.4 Q 419.1 345.9 432.2 344.7 Q 445.4 343.5 453.2 351.4 Q 461.0 359.3 467.2 368.6 Z" fill="none" stroke="#300702" stroke-opacity="0.34" stroke-width="1.5"/>
+    <ellipse cx="400" cy="363" rx="19" ry="11" fill="url(#sheen)"/>
+    <circle cx="396" cy="360" r="4" fill="#ffffff" opacity="0.9"/>
+  </g>
+  <ellipse cx="92" cy="550" rx="39" ry="12" fill="url(#cast)"/>
+  <clipPath id="c900"><path d="M 120.1 531.3 L 103.3 549.3 L 78.5 553.4 L 60.9 536.5 L 54.6 516.7 L 73.5 505.5 L 105.3 514.0 Z"/></clipPath>
+  <g clip-path="url(#c900)">
+    <rect width="600" height="600" fill="url(#base)"/>
+    <rect width="600" height="600" fill="#d29088" filter="url(#cloudAs)" opacity="0.50"/>
+    <rect width="600" height="600" fill="#300702" filter="url(#cloudBs)" opacity="0.36"/>
+    <rect width="600" height="600" fill="#d29088" filter="url(#vein)" opacity="0.17"/>
+    <rect width="600" height="600" fill="#d8c9a8" filter="url(#fleck)" opacity="0.10"/>
+    <rect width="600" height="600" fill="#ffffff" filter="url(#grain)" opacity="0.16"/>
+  </g>
+  <ellipse cx="86" cy="530" rx="34" ry="27" fill="url(#shade)" opacity="0.8" clip-path="url(#c900)"/>
+  <path d="M 120.1 531.3 L 103.3 549.3 L 78.5 553.4 L 60.9 536.5 L 54.6 516.7 L 73.5 505.5 L 105.3 514.0 Z" fill="none" stroke="#300702" stroke-opacity="0.30" stroke-width="1.2"/>
+  <ellipse cx="76" cy="520" rx="10" ry="7" fill="url(#sheen)" opacity="0.65"/>
+  <ellipse cx="202" cy="573" rx="32" ry="10" fill="url(#cast)"/>
+  <clipPath id="c901"><path d="M 224.3 553.2 L 207.2 569.3 L 194.1 575.7 L 173.3 563.1 L 176.2 549.4 L 188.5 540.2 L 211.6 536.9 Z"/></clipPath>
+  <g clip-path="url(#c901)">
+    <rect width="600" height="600" fill="url(#base)"/>
+    <rect width="600" height="600" fill="#d29088" filter="url(#cloudAs)" opacity="0.50"/>
+    <rect width="600" height="600" fill="#300702" filter="url(#cloudBs)" opacity="0.36"/>
+    <rect width="600" height="600" fill="#d29088" filter="url(#vein)" opacity="0.17"/>
+    <rect width="600" height="600" fill="#d8c9a8" filter="url(#fleck)" opacity="0.10"/>
+    <rect width="600" height="600" fill="#ffffff" filter="url(#grain)" opacity="0.16"/>
+  </g>
+  <ellipse cx="196" cy="556" rx="28" ry="22" fill="url(#shade)" opacity="0.8" clip-path="url(#c901)"/>
+  <path d="M 224.3 553.2 L 207.2 569.3 L 194.1 575.7 L 173.3 563.1 L 176.2 549.4 L 188.5 540.2 L 211.6 536.9 Z" fill="none" stroke="#300702" stroke-opacity="0.30" stroke-width="1.2"/>
+  <ellipse cx="188" cy="548" rx="8" ry="6" fill="url(#sheen)" opacity="0.65"/>
+  <ellipse cx="476" cy="543" rx="37" ry="11" fill="url(#cast)"/>
+  <clipPath id="c902"><path d="M 494.0 526.6 L 487.8 543.3 L 466.0 544.8 L 443.6 533.8 L 444.7 510.1 L 463.0 506.5 L 486.4 502.8 Z"/></clipPath>
+  <g clip-path="url(#c902)">
+    <rect width="600" height="600" fill="url(#base)"/>
+    <rect width="600" height="600" fill="#d29088" filter="url(#cloudAs)" opacity="0.50"/>
+    <rect width="600" height="600" fill="#300702" filter="url(#cloudBs)" opacity="0.36"/>
+    <rect width="600" height="600" fill="#d29088" filter="url(#vein)" opacity="0.17"/>
+    <rect width="600" height="600" fill="#d8c9a8" filter="url(#fleck)" opacity="0.10"/>
+    <rect width="600" height="600" fill="#ffffff" filter="url(#grain)" opacity="0.16"/>
+  </g>
+  <ellipse cx="470" cy="524" rx="32" ry="25" fill="url(#shade)" opacity="0.8" clip-path="url(#c902)"/>
+  <path d="M 494.0 526.6 L 487.8 543.3 L 466.0 544.8 L 443.6 533.8 L 444.7 510.1 L 463.0 506.5 L 486.4 502.8 Z" fill="none" stroke="#300702" stroke-opacity="0.30" stroke-width="1.2"/>
+  <ellipse cx="461" cy="514" rx="10" ry="6" fill="url(#sheen)" opacity="0.65"/>
+  <ellipse cx="544" cy="576" rx="30" ry="9" fill="url(#cast)"/>
+  <clipPath id="c903"><path d="M 565.0 558.4 L 550.9 574.5 L 530.3 576.5 L 514.1 565.7 L 514.0 552.3 L 531.9 540.3 L 550.7 549.7 Z"/></clipPath>
+  <g clip-path="url(#c903)">
+    <rect width="600" height="600" fill="url(#base)"/>
+    <rect width="600" height="600" fill="#d29088" filter="url(#cloudAs)" opacity="0.50"/>
+    <rect width="600" height="600" fill="#300702" filter="url(#cloudBs)" opacity="0.36"/>
+    <rect width="600" height="600" fill="#d29088" filter="url(#vein)" opacity="0.17"/>
+    <rect width="600" height="600" fill="#d8c9a8" filter="url(#fleck)" opacity="0.10"/>
+    <rect width="600" height="600" fill="#ffffff" filter="url(#grain)" opacity="0.16"/>
+  </g>
+  <ellipse cx="538" cy="560" rx="26" ry="20" fill="url(#shade)" opacity="0.8" clip-path="url(#c903)"/>
+  <path d="M 565.0 558.4 L 550.9 574.5 L 530.3 576.5 L 514.1 565.7 L 514.0 552.3 L 531.9 540.3 L 550.7 549.7 Z" fill="none" stroke="#300702" stroke-opacity="0.30" stroke-width="1.2"/>
+  <ellipse cx="531" cy="552" rx="8" ry="5" fill="url(#sheen)" opacity="0.65"/>
+  <ellipse cx="148" cy="593" rx="25" ry="7" fill="url(#cast)"/>
+  <clipPath id="c904"><path d="M 161.2 581.2 L 157.9 593.1 L 135.5 594.5 L 124.9 588.0 L 123.7 574.5 L 137.3 566.8 L 155.2 568.4 Z"/></clipPath>
+  <g clip-path="url(#c904)">
+    <rect width="600" height="600" fill="url(#base)"/>
+    <rect width="600" height="600" fill="#d29088" filter="url(#cloudAs)" opacity="0.50"/>
+    <rect width="600" height="600" fill="#300702" filter="url(#cloudBs)" opacity="0.36"/>
+    <rect width="600" height="600" fill="#d29088" filter="url(#vein)" opacity="0.17"/>
+    <rect width="600" height="600" fill="#d8c9a8" filter="url(#fleck)" opacity="0.10"/>
+    <rect width="600" height="600" fill="#ffffff" filter="url(#grain)" opacity="0.16"/>
+  </g>
+  <ellipse cx="142" cy="580" rx="22" ry="17" fill="url(#shade)" opacity="0.8" clip-path="url(#c904)"/>
+  <path d="M 161.2 581.2 L 157.9 593.1 L 135.5 594.5 L 124.9 588.0 L 123.7 574.5 L 137.3 566.8 L 155.2 568.4 Z" fill="none" stroke="#300702" stroke-opacity="0.30" stroke-width="1.2"/>
+  <ellipse cx="136" cy="573" rx="7" ry="4" fill="url(#sheen)" opacity="0.65"/>
+  <g>
+    <rect x="171" y="506" width="258" height="64" rx="3" fill="#6d5a45" opacity="0.18"
+          transform="translate(3,4)"/>
+    <rect x="171" y="506" width="258" height="64" rx="3" fill="#fdfcf9"/>
+    <rect x="177" y="512" width="246" height="52" rx="1" fill="none" stroke="#c9a44c" stroke-width="1.1"/>
+    <text x="300" y="536" text-anchor="middle" font-family="Georgia,'Times New Roman',serif"
+          font-size="19" letter-spacing="2.2" fill="#2f2a24">RED JASPER</text>
+    <text x="300" y="556" text-anchor="middle" font-family="Georgia,'Times New Roman',serif"
+          font-size="12.5" font-style="italic" fill="#6b6155">strength &amp; grounding</text>
+  </g>
+</svg>

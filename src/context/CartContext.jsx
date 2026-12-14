@@ -1,4 +1,5 @@
 import React, { createContext, useContext, useState, useEffect } from 'react';
+import { getProductById } from '../data/products';
 
 const CartContext = createContext();
 
@@ -10,11 +11,21 @@ export const useCart = () => {
   return context;
 };
 
+// Saved carts can hold old prices, or items that can no longer be bought.
+const refreshSaved = (items) =>
+  items.flatMap((item) => {
+    if (!item.type?.startsWith('crystal')) return [item];
+    const product = getProductById(item.id);
+    // Silver needs a Pendant/Ring choice, which an older plain entry lacks.
+    if (!product?.canBuy || (product.options && item.type === 'crystal')) return [];
+    return [{ ...item, priceRange: product.priceRange, image: product.image }];
+  });
+
 export const CartProvider = ({ children }) => {
   const [cartItems, setCartItems] = useState(() => {
     // Load cart from localStorage on init
     const savedCart = localStorage.getItem('spiritualShopCart');
-    return savedCart ? JSON.parse(savedCart) : [];
+    return savedCart ? refreshSaved(JSON.parse(savedCart)) : [];
   });
 
   const [isCartOpen, setIsCartOpen] = useState(false);

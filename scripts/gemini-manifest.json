@@ -1,0 +1,1142 @@
+{
+  "spheres/Amethyst": {
+    "model": "gemini-2.5-flash-image",
+    "at": "2026-12-14T13:30:31.677Z",
+    "bytes": 609489
+  },
+  "spheres/Carnelian": {
+    "model": "gemini-2.5-flash-image",
+    "at": "2026-12-14T13:31:16.699Z",
+    "bytes": 627242
+  },
+  "spheres/Citrine": {
+    "model": "gemini-2.5-flash-image",
+    "at": "2026-12-14T13:31:35.868Z",
+    "bytes": 638351
+  },
+  "spheres/Clear Quartz": {
+    "model": "gemini-2.5-flash-image",
+    "at": "2026-12-14T13:31:56.272Z",
+    "bytes": 649332
+  },
+  "spheres/Howlite": {
+    "model": "gemini-2.5-flash-image",
+    "at": "2026-12-14T13:32:14.218Z",
+    "bytes": 591188
+  },
+  "spheres/Labradorite": {
+    "model": "gemini-2.5-flash-image",
+    "at": "2026-12-14T13:32:33.074Z",
+    "bytes": 613829
+  },
+  "spheres/Lapis Lazuli": {
+    "model": "gemini-2.5-flash-image",
+    "at": "2026-12-14T13:32:54.470Z",
+    "bytes": 653247
+  },
+  "spheres/Moonstone": {
+    "model": "gemini-2.5-flash-image",
+    "at": "2026-12-14T13:33:13.245Z",
+    "bytes": 581607
+  },
+  "spheres/Pyrite": {
+    "model": "gemini-2.5-flash-image",
+    "at": "2026-12-14T13:33:33.485Z",
+    "bytes": 634550
+  },
+  "spheres/Red Jasper": {
+    "model": "gemini-2.5-flash-image",
+    "at": "2026-12-14T13:33:51.027Z",
+    "bytes": 609621
+  },
+  "spheres/Rose Quartz": {
+    "model": "gemini-2.5-flash-image",
+    "at": "2026-12-14T13:34:10.523Z",
+    "bytes": 600686
+  },
+  "spheres/Selenite": {
+    "model": "gemini-2.5-flash-image",
+    "at": "2026-12-14T13:34:29.880Z",
+    "bytes": 555932
+  },
+  "tumbles/Amethyst": {
+    "model": "gemini-2.5-flash-image",
+    "at": "2026-12-14T13:34:49.134Z",
+    "bytes": 662484
+  },
+  "tumbles/Carnelian": {
+    "model": "gemini-2.5-flash-image",
+    "at": "2026-12-14T13:35:06.952Z",
+    "bytes": 560237
+  },
+  "tumbles/Citrine": {
+    "model": "gemini-2.5-flash-image",
+    "at": "2026-12-14T13:35:24.793Z",
+    "bytes": 569971
+  },
+  "tumbles/Clear Quartz": {
+    "model": "gemini-2.5-flash-image",
+    "at": "2026-12-14T13:35:43.588Z",
+    "bytes": 602567
+  },
+  "tumbles/Howlite": {
+    "model": "gemini-2.5-flash-image",
+    "at": "2026-12-14T13:36:03.026Z",
+    "bytes": 505886
+  },
+  "tumbles/Labradorite": {
+    "model": "gemini-2.5-flash-image",
+    "at": "2026-12-14T13:36:21.840Z",
+    "bytes": 601948
+  },
+  "tumbles/Lapis Lazuli": {
+    "model": "gemini-2.5-flash-image",
+    "at": "2026-12-14T13:36:40.210Z",
+    "bytes": 540424
+  },
+  "tumbles/Moonstone": {
+    "model": "gemini-2.5-flash-image",
+    "at": "2026-12-14T13:37:00.954Z",
+    "bytes": 506711
+  },
+  "tumbles/Pyrite": {
+    "model": "gemini-2.5-flash-image",
+    "at": "2026-12-14T13:37:20.166Z",
+    "bytes": 596887
+  },
+  "tumbles/Red Jasper": {
+    "model": "gemini-2.5-flash-image",
+    "at": "2026-12-14T13:37:37.103Z",
+    "bytes": 507539
+  },
+  "tumbles/Rose Quartz": {
+    "model": "gemini-2.5-flash-image",
+    "at": "2026-12-14T13:37:55.077Z",
+    "bytes": 509228
+  },
+  "tumbles/Selenite": {
+    "model": "gemini-2.5-flash-image",
+    "at": "2026-12-14T13:38:11.761Z",
+    "bytes": 518392
+  },
+  "wands/Amethyst": {
+    "model": "gemini-2.5-flash-image",
+    "at": "2026-12-14T13:38:29.613Z",
+    "bytes": 600456
+  },
+  "wands/Carnelian": {
+    "model": "gemini-2.5-flash-image",
+    "at": "2026-12-14T13:38:50.377Z",
+    "bytes": 619234
+  },
+  "wands/Citrine": {
+    "model": "gemini-2.5-flash-image",
+    "at": "2026-12-14T13:39:09.313Z",
+    "bytes": 631487
+  },
+  "wands/Clear Quartz": {
+    "model": "gemini-2.5-flash-image",
+    "at": "2026-12-14T13:39:29.788Z",
+    "bytes": 663523
+  },
+  "wands/Howlite": {
+    "model": "gemini-2.5-flash-image",
+    "at": "2026-12-14T13:39:47.966Z",
+    "bytes": 564699
+  },
+  "wands/Labradorite": {
+    "model": "gemini-2.5-flash-image",
+    "at": "2026-12-14T13:40:06.345Z",
+    "bytes": 630588
+  },
+  "wands/Lapis Lazuli": {
+    "model": "gemini-2.5-flash-image",
+    "at": "2026-12-14T13:40:25.074Z",
+    "bytes": 627097
+  },
+  "wands/Moonstone": {
+    "model": "gemini-2.5-flash-image",
+    "at": "2026-12-14T13:40:44.669Z",
+    "bytes": 560061
+  },
+  "wands/Pyrite": {
+    "model": "gemini-2.5-flash-image",
+    "at": "2026-12-14T13:41:04.389Z",
+    "bytes": 536038
+  },
+  "wands/Red Jasper": {
+    "model": "gemini-2.5-flash-image",
+    "at": "2026-12-14T13:41:22.706Z",
+    "bytes": 577034
+  },
+  "wands/Rose Quartz": {
+    "model": "gemini-2.5-flash-image",
+    "at": "2026-12-14T13:41:41.632Z",
+    "bytes": 596119
+  },
+  "wands/Selenite": {
+    "model": "gemini-2.5-flash-image",
+    "at": "2026-12-14T13:42:00.611Z",
+    "bytes": 592595
+  },
+  "pendants/Amethyst": {
+    "model": "gemini-2.5-flash-image",
+    "at": "2026-12-14T13:42:20.855Z",
+    "bytes": 544701
+  },
+  "pendants/Carnelian": {
+    "model": "gemini-2.5-flash-image",
+    "at": "2026-12-14T13:42:40.110Z",
+    "bytes": 538626
+  },
+  "pendants/Citrine": {
+    "model": "gemini-2.5-flash-image",
+    "at": "2026-12-14T13:42:58.682Z",
+    "bytes": 582325
+  },
+  "pendants/Clear Quartz": {
+    "model": "gemini-2.5-flash-image",
+    "at": "2026-12-14T13:43:17.323Z",
+    "bytes": 610800
+  },
+  "pendants/Howlite": {
+    "model": "gemini-2.5-flash-image",
+    "at": "2026-12-14T13:43:34.935Z",
+    "bytes": 474155
+  },
+  "pendants/Labradorite": {
+    "model": "gemini-2.5-flash-image",
+    "at": "2026-12-14T13:43:54.590Z",
+    "bytes": 610334
+  },
+  "pendants/Lapis Lazuli": {
+    "model": "gemini-2.5-flash-image",
+    "at": "2026-12-14T13:44:14.207Z",
+    "bytes": 548822
+  },
+  "pendants/Moonstone": {
+    "model": "gemini-2.5-flash-image",
+    "at": "2026-12-14T13:44:32.116Z",
+    "bytes": 595743
+  },
+  "pendants/Pyrite": {
+    "model": "gemini-2.5-flash-image",
+    "at": "2026-12-14T13:44:51.738Z",
+    "bytes": 513444
+  },
+  "pendants/Red Jasper": {
+    "model": "gemini-2.5-flash-image",
+    "at": "2026-12-14T13:45:10.929Z",
+    "bytes": 523239
+  },
+  "pendants/Rose Quartz": {
+    "model": "gemini-2.5-flash-image",
+    "at": "2026-12-14T13:45:29.489Z",
+    "bytes": 583455
+  },
+  "pendants/Selenite": {
+    "model": "gemini-2.5-flash-image",
+    "at": "2026-12-14T13:45:49.768Z",
+    "bytes": 569897
+  },
+  "bracelets/Ruby": {
+    "model": "gemini-2.5-flash-image",
+    "at": "2026-12-14T14:47:40.505Z",
+    "bytes": 23674
+  },
+  "bracelets/Larimar": {
+    "model": "gemini-2.5-flash-image",
+    "at": "2026-12-14T14:47:39.601Z",
+    "bytes": 16568
+  },
+  "bracelets/African Turquoise": {
+    "model": "gemini-2.5-flash-image",
+    "at": "2026-12-14T14:47:58.878Z",
+    "bytes": 21244
+  },
+  "bracelets/Amazonite": {
+    "model": "gemini-2.5-flash-image",
+    "at": "2026-12-14T14:47:58.989Z",
+    "bytes": 13810
+  },
+  "bracelets/7 Chakra": {
+    "model": "gemini-2.5-flash-image",
+    "at": "2026-12-14T14:48:01.102Z",
+    "bytes": 16802
+  },
+  "bracelets/Angel Aura Quartz": {
+    "model": "gemini-2.5-flash-image",
+    "at": "2026-12-14T14:48:02.273Z",
+    "bytes": 19578
+  },
+  "bracelets/Aquamarine": {
+    "model": "gemini-2.5-flash-image",
+    "at": "2026-12-14T14:48:07.317Z",
+    "bytes": 12018
+  },
+  "bracelets/Angelite": {
+    "model": "gemini-2.5-flash-image",
+    "at": "2026-12-14T14:48:08.330Z",
+    "bytes": 11892
+  },
+  "bracelets/Black Jet": {
+    "model": "gemini-2.5-flash-image",
+    "at": "2026-12-14T14:48:10.694Z",
+    "bytes": 22812
+  },
+  "bracelets/Black Obsidian": {
+    "model": "gemini-2.5-flash-image",
+    "at": "2026-12-14T14:48:11.636Z",
+    "bytes": 22474
+  },
+  "bracelets/Black Tourmaline": {
+    "model": "gemini-2.5-flash-image",
+    "at": "2026-12-14T14:48:16.976Z",
+    "bytes": 23474
+  },
+  "bracelets/Bloodstone": {
+    "model": "gemini-2.5-flash-image",
+    "at": "2026-12-14T14:48:17.611Z",
+    "bytes": 21422
+  },
+  "bracelets/Blue Lace Agate": {
+    "model": "gemini-2.5-flash-image",
+    "at": "2026-12-14T14:48:19.138Z",
+    "bytes": 12648
+  },
+  "bracelets/Blue Apatite": {
+    "model": "gemini-2.5-flash-image",
+    "at": "2026-12-14T14:48:19.416Z",
+    "bytes": 22266
+  },
+  "bracelets/Bronzite": {
+    "model": "gemini-2.5-flash-image",
+    "at": "2026-12-14T14:57:16.401Z",
+    "bytes": 17518
+  },
+  "bracelets/Botswana Agate": {
+    "model": "gemini-2.5-flash-image",
+    "at": "2026-12-14T14:48:28.119Z",
+    "bytes": 15500
+  },
+  "bracelets/Cat's Eye": {
+    "model": "gemini-2.5-flash-image",
+    "at": "2026-12-14T14:48:30.169Z",
+    "bytes": 14988
+  },
+  "bracelets/Chrysocolla": {
+    "model": "gemini-2.5-flash-image",
+    "at": "2026-12-14T14:48:30.243Z",
+    "bytes": 16768
+  },
+  "bracelets/Chrysoprase": {
+    "model": "gemini-2.5-flash-image",
+    "at": "2026-12-14T14:48:36.159Z",
+    "bytes": 13984
+  },
+  "bracelets/Elite Shungite": {
+    "model": "gemini-2.5-flash-image",
+    "at": "2026-12-14T14:48:37.980Z",
+    "bytes": 22790
+  },
+  "bracelets/Garnet": {
+    "model": "gemini-2.5-flash-image",
+    "at": "2026-12-14T14:48:38.738Z",
+    "bytes": 22082
+  },
+  "bracelets/Fire Agate": {
+    "model": "gemini-2.5-flash-image",
+    "at": "2026-12-14T14:48:39.539Z",
+    "bytes": 26182
+  },
+  "bracelets/Green Aventurine": {
+    "model": "gemini-2.5-flash-image",
+    "at": "2026-12-14T14:48:44.824Z",
+    "bytes": 17552
+  },
+  "bracelets/Golden Sheen Obsidian": {
+    "model": "gemini-2.5-flash-image",
+    "at": "2026-12-14T14:57:17.371Z",
+    "bytes": 19046
+  },
+  "bracelets/Hematite": {
+    "model": "gemini-2.5-flash-image",
+    "at": "2026-12-14T14:48:47.344Z",
+    "bytes": 18666
+  },
+  "bracelets/Herkimer Diamond": {
+    "model": "gemini-2.5-flash-image",
+    "at": "2026-12-14T14:48:48.529Z",
+    "bytes": 18114
+  },
+  "bracelets/Iolite": {
+    "model": "gemini-2.5-flash-image",
+    "at": "2026-12-14T14:48:53.001Z",
+    "bytes": 14326
+  },
+  "bracelets/Kunzite": {
+    "model": "gemini-2.5-flash-image",
+    "at": "2026-12-14T14:48:56.643Z",
+    "bytes": 16674
+  },
+  "bracelets/Jade": {
+    "model": "gemini-2.5-flash-image",
+    "at": "2026-12-14T14:48:57.369Z",
+    "bytes": 16562
+  },
+  "bracelets/Kyanite": {
+    "model": "gemini-2.5-flash-image",
+    "at": "2026-12-14T14:48:57.664Z",
+    "bytes": 22402
+  },
+  "bracelets/Larvikite": {
+    "model": "gemini-2.5-flash-image",
+    "at": "2026-12-14T14:49:00.897Z",
+    "bytes": 22876
+  },
+  "bracelets/Lepidolite": {
+    "model": "gemini-2.5-flash-image",
+    "at": "2026-12-14T14:49:04.965Z",
+    "bytes": 15000
+  },
+  "bracelets/Lava": {
+    "model": "gemini-2.5-flash-image",
+    "at": "2026-12-14T14:49:06.008Z",
+    "bytes": 22458
+  },
+  "bracelets/Malachite": {
+    "model": "gemini-2.5-flash-image",
+    "at": "2026-12-14T14:49:07.059Z",
+    "bytes": 17050
+  },
+  "bracelets/Morganite": {
+    "model": "gemini-2.5-flash-image",
+    "at": "2026-12-14T14:49:07.607Z",
+    "bytes": 15672
+  },
+  "bracelets/Mother of Pearl": {
+    "model": "gemini-2.5-flash-image",
+    "at": "2026-12-14T14:49:13.807Z",
+    "bytes": 13756
+  },
+  "bracelets/Multi Fluorite": {
+    "model": "gemini-2.5-flash-image",
+    "at": "2026-12-14T14:49:15.689Z",
+    "bytes": 18748
+  },
+  "bracelets/Moss Agate": {
+    "model": "gemini-2.5-flash-image",
+    "at": "2026-12-14T14:49:15.768Z",
+    "bytes": 18844
+  },
+  "bracelets/Multi Tourmaline": {
+    "model": "gemini-2.5-flash-image",
+    "at": "2026-12-14T14:49:17.097Z",
+    "bytes": 20932
+  },
+  "bracelets/Peridot": {
+    "model": "gemini-2.5-flash-image",
+    "at": "2026-12-14T14:49:21.059Z",
+    "bytes": 22210
+  },
+  "bracelets/Pink Rhodonite": {
+    "model": "gemini-2.5-flash-image",
+    "at": "2026-12-14T14:49:22.817Z",
+    "bytes": 17080
+  },
+  "bracelets/Prehnite": {
+    "model": "gemini-2.5-flash-image",
+    "at": "2026-12-14T14:49:25.755Z",
+    "bytes": 13920
+  },
+  "bracelets/Pink Tourmaline": {
+    "model": "gemini-2.5-flash-image",
+    "at": "2026-12-14T14:49:25.980Z",
+    "bytes": 21944
+  },
+  "bracelets/Red Amber": {
+    "model": "gemini-2.5-flash-image",
+    "at": "2026-12-14T14:49:28.040Z",
+    "bytes": 20218
+  },
+  "bracelets/Red Coral": {
+    "model": "gemini-2.5-flash-image",
+    "at": "2026-12-14T14:49:32.405Z",
+    "bytes": 22750
+  },
+  "bracelets/Rhodochrosite": {
+    "model": "gemini-2.5-flash-image",
+    "at": "2026-12-14T14:57:14.593Z",
+    "bytes": 18264
+  },
+  "bracelets/Rhodonite": {
+    "model": "gemini-2.5-flash-image",
+    "at": "2026-12-14T14:49:36.664Z",
+    "bytes": 19012
+  },
+  "bracelets/Rutilated Quartz": {
+    "model": "gemini-2.5-flash-image",
+    "at": "2026-12-14T14:49:36.938Z",
+    "bytes": 16710
+  },
+  "bracelets/Sapphire": {
+    "model": "gemini-2.5-flash-image",
+    "at": "2026-12-14T14:49:40.658Z",
+    "bytes": 15840
+  },
+  "bracelets/Serpentine": {
+    "model": "gemini-2.5-flash-image",
+    "at": "2026-12-14T14:49:42.235Z",
+    "bytes": 14634
+  },
+  "bracelets/Sodalite": {
+    "model": "gemini-2.5-flash-image",
+    "at": "2026-12-14T14:49:44.746Z",
+    "bytes": 20472
+  },
+  "bracelets/Smoky Quartz": {
+    "model": "gemini-2.5-flash-image",
+    "at": "2026-12-14T14:49:45.574Z",
+    "bytes": 27930
+  },
+  "bracelets/Strawberry Quartz": {
+    "model": "gemini-2.5-flash-image",
+    "at": "2026-12-14T14:49:48.018Z",
+    "bytes": 15922
+  },
+  "bracelets/Sulemani Onyx": {
+    "model": "gemini-2.5-flash-image",
+    "at": "2026-12-14T14:49:51.268Z",
+    "bytes": 18050
+  },
+  "bracelets/Super 7": {
+    "model": "gemini-2.5-flash-image",
+    "at": "2026-12-14T14:49:54.533Z",
+    "bytes": 20084
+  },
+  "bracelets/Sunstone": {
+    "model": "gemini-2.5-flash-image",
+    "at": "2026-12-14T14:49:55.053Z",
+    "bytes": 16596
+  },
+  "bracelets/Tanzanite": {
+    "model": "gemini-2.5-flash-image",
+    "at": "2026-12-14T14:49:56.085Z",
+    "bytes": 19106
+  },
+  "bracelets/Tiger Eye": {
+    "model": "gemini-2.5-flash-image",
+    "at": "2026-12-14T14:49:58.864Z",
+    "bytes": 23610
+  },
+  "bracelets/Unakite": {
+    "model": "gemini-2.5-flash-image",
+    "at": "2026-12-14T14:50:03.531Z",
+    "bytes": 21580
+  },
+  "mala/Amazonite": {
+    "model": "gemini-2.5-flash-image",
+    "at": "2026-12-14T14:50:13.551Z",
+    "bytes": 12912
+  },
+  "mala/Amethyst": {
+    "model": "gemini-2.5-flash-image",
+    "at": "2026-12-14T14:50:16.368Z",
+    "bytes": 18712
+  },
+  "mala/7 Chakra": {
+    "model": "gemini-2.5-flash-image",
+    "at": "2026-12-14T14:50:17.864Z",
+    "bytes": 16270
+  },
+  "mala/Angelite": {
+    "model": "gemini-2.5-flash-image",
+    "at": "2026-12-14T14:50:18.178Z",
+    "bytes": 13846
+  },
+  "mala/Aquamarine": {
+    "model": "gemini-2.5-flash-image",
+    "at": "2026-12-14T14:50:22.857Z",
+    "bytes": 12486
+  },
+  "mala/Black Tourmaline": {
+    "model": "gemini-2.5-flash-image",
+    "at": "2026-12-14T14:50:27.257Z",
+    "bytes": 13382
+  },
+  "mala/Black Obsidian": {
+    "model": "gemini-2.5-flash-image",
+    "at": "2026-12-14T14:50:29.690Z",
+    "bytes": 21338
+  },
+  "mala/Bloodstone": {
+    "model": "gemini-2.5-flash-image",
+    "at": "2026-12-14T14:50:31.092Z",
+    "bytes": 15070
+  },
+  "mala/Blue Apatite": {
+    "model": "gemini-2.5-flash-image",
+    "at": "2026-12-14T14:50:33.211Z",
+    "bytes": 25112
+  },
+  "mala/Blue Lace Agate": {
+    "model": "gemini-2.5-flash-image",
+    "at": "2026-12-14T14:50:38.441Z",
+    "bytes": 14064
+  },
+  "mala/Carnelian": {
+    "model": "gemini-2.5-flash-image",
+    "at": "2026-12-14T14:50:42.478Z",
+    "bytes": 20952
+  },
+  "mala/Cat's Eye": {
+    "model": "gemini-2.5-flash-image",
+    "at": "2026-12-14T14:50:43.008Z",
+    "bytes": 17360
+  },
+  "mala/Chrysocolla": {
+    "model": "gemini-2.5-flash-image",
+    "at": "2026-12-14T14:50:45.080Z",
+    "bytes": 18638
+  },
+  "mala/Citrine": {
+    "model": "gemini-2.5-flash-image",
+    "at": "2026-12-14T14:50:51.285Z",
+    "bytes": 24350
+  },
+  "mala/Clear Quartz": {
+    "model": "gemini-2.5-flash-image",
+    "at": "2026-12-14T14:50:53.098Z",
+    "bytes": 19616
+  },
+  "mala/Fire Agate": {
+    "model": "gemini-2.5-flash-image",
+    "at": "2026-12-14T14:50:54.024Z",
+    "bytes": 19536
+  },
+  "mala/Garnet": {
+    "model": "gemini-2.5-flash-image",
+    "at": "2026-12-14T14:50:55.268Z",
+    "bytes": 17766
+  },
+  "mala/Golden Sheen Obsidian": {
+    "model": "gemini-2.5-flash-image",
+    "at": "2026-12-14T14:51:02.111Z",
+    "bytes": 19232
+  },
+  "mala/Hematite": {
+    "model": "gemini-2.5-flash-image",
+    "at": "2026-12-14T14:51:03.649Z",
+    "bytes": 22272
+  },
+  "mala/Howlite": {
+    "model": "gemini-2.5-flash-image",
+    "at": "2026-12-14T14:51:05.120Z",
+    "bytes": 14710
+  },
+  "mala/Green Aventurine": {
+    "model": "gemini-2.5-flash-image",
+    "at": "2026-12-14T14:51:05.493Z",
+    "bytes": 15458
+  },
+  "mala/Jade": {
+    "model": "gemini-2.5-flash-image",
+    "at": "2026-12-14T14:51:12.339Z",
+    "bytes": 17788
+  },
+  "mala/Lapis Lazuli": {
+    "model": "gemini-2.5-flash-image",
+    "at": "2026-12-14T14:51:18.000Z",
+    "bytes": 19512
+  },
+  "mala/Kyanite": {
+    "model": "gemini-2.5-flash-image",
+    "at": "2026-12-14T14:51:18.824Z",
+    "bytes": 25822
+  },
+  "mala/Kunzite": {
+    "model": "gemini-2.5-flash-image",
+    "at": "2026-12-14T14:51:19.126Z",
+    "bytes": 13924
+  },
+  "mala/Larvikite": {
+    "model": "gemini-2.5-flash-image",
+    "at": "2026-12-14T14:51:24.405Z",
+    "bytes": 21488
+  },
+  "mala/Malachite": {
+    "model": "gemini-2.5-flash-image",
+    "at": "2026-12-14T14:51:30.280Z",
+    "bytes": 26948
+  },
+  "mala/Lava": {
+    "model": "gemini-2.5-flash-image",
+    "at": "2026-12-14T14:51:30.942Z",
+    "bytes": 20356
+  },
+  "mala/Lepidolite": {
+    "model": "gemini-2.5-flash-image",
+    "at": "2026-12-14T14:51:31.287Z",
+    "bytes": 13660
+  },
+  "mala/Morganite": {
+    "model": "gemini-2.5-flash-image",
+    "at": "2026-12-14T14:51:35.964Z",
+    "bytes": 15628
+  },
+  "mala/Moss Agate": {
+    "model": "gemini-2.5-flash-image",
+    "at": "2026-12-14T14:51:40.781Z",
+    "bytes": 16746
+  },
+  "mala/Pink Rhodonite": {
+    "model": "gemini-2.5-flash-image",
+    "at": "2026-12-14T14:51:42.852Z",
+    "bytes": 18650
+  },
+  "mala/Multi Fluorite": {
+    "model": "gemini-2.5-flash-image",
+    "at": "2026-12-14T14:51:42.990Z",
+    "bytes": 19064
+  },
+  "mala/Pyrite": {
+    "model": "gemini-2.5-flash-image",
+    "at": "2026-12-14T14:51:45.059Z",
+    "bytes": 21758
+  },
+  "mala/Moonstone": {
+    "model": "gemini-2.5-flash-image",
+    "at": "2026-12-14T14:51:51.037Z",
+    "bytes": 13128
+  },
+  "mala/Red Jasper": {
+    "model": "gemini-2.5-flash-image",
+    "at": "2026-12-14T14:51:52.117Z",
+    "bytes": 17404
+  },
+  "mala/Rhodonite": {
+    "model": "gemini-2.5-flash-image",
+    "at": "2026-12-14T14:51:54.207Z",
+    "bytes": 17834
+  },
+  "mala/Rose Quartz": {
+    "model": "gemini-2.5-flash-image",
+    "at": "2026-12-14T14:51:55.668Z",
+    "bytes": 14500
+  },
+  "mala/Serpentine": {
+    "model": "gemini-2.5-flash-image",
+    "at": "2026-12-14T14:52:02.168Z",
+    "bytes": 15452
+  },
+  "mala/Selenite": {
+    "model": "gemini-2.5-flash-image",
+    "at": "2026-12-14T14:52:02.298Z",
+    "bytes": 11124
+  },
+  "mala/Smoky Quartz": {
+    "model": "gemini-2.5-flash-image",
+    "at": "2026-12-14T14:52:06.854Z",
+    "bytes": 21682
+  },
+  "mala/Sodalite": {
+    "model": "gemini-2.5-flash-image",
+    "at": "2026-12-14T14:52:07.252Z",
+    "bytes": 21012
+  },
+  "mala/Sulemani Onyx": {
+    "model": "gemini-2.5-flash-image",
+    "at": "2026-12-14T14:52:12.922Z",
+    "bytes": 16454
+  },
+  "mala/Sunstone": {
+    "model": "gemini-2.5-flash-image",
+    "at": "2026-12-14T14:52:16.926Z",
+    "bytes": 15930
+  },
+  "mala/Tiger Eye": {
+    "model": "gemini-2.5-flash-image",
+    "at": "2026-12-14T14:52:17.086Z",
+    "bytes": 25050
+  },
+  "mala/Unakite": {
+    "model": "gemini-2.5-flash-image",
+    "at": "2026-12-14T14:52:18.576Z",
+    "bytes": 25736
+  },
+  "silver/Angelite": {
+    "model": "gemini-2.5-flash-image",
+    "at": "2026-12-14T14:52:28.615Z",
+    "bytes": 11306
+  },
+  "silver/African Turquoise": {
+    "model": "gemini-2.5-flash-image",
+    "at": "2026-12-14T14:52:29.853Z",
+    "bytes": 15216
+  },
+  "silver/Amethyst": {
+    "model": "gemini-2.5-flash-image",
+    "at": "2026-12-14T14:52:29.931Z",
+    "bytes": 12568
+  },
+  "silver/Amazonite": {
+    "model": "gemini-2.5-flash-image",
+    "at": "2026-12-14T14:52:30.000Z",
+    "bytes": 10864
+  },
+  "silver/Black Tourmaline": {
+    "model": "gemini-2.5-flash-image",
+    "at": "2026-12-14T14:52:39.000Z",
+    "bytes": 14090
+  },
+  "silver/Black Obsidian": {
+    "model": "gemini-2.5-flash-image",
+    "at": "2026-12-14T14:52:40.308Z",
+    "bytes": 10554
+  },
+  "silver/Blue Lace Agate": {
+    "model": "gemini-2.5-flash-image",
+    "at": "2026-12-14T14:52:42.580Z",
+    "bytes": 10078
+  },
+  "silver/Bloodstone": {
+    "model": "gemini-2.5-flash-image",
+    "at": "2026-12-14T14:52:42.600Z",
+    "bytes": 15146
+  },
+  "silver/Carnelian": {
+    "model": "gemini-2.5-flash-image",
+    "at": "2026-12-14T14:52:48.200Z",
+    "bytes": 12214
+  },
+  "silver/Citrine": {
+    "model": "gemini-2.5-flash-image",
+    "at": "2026-12-14T14:52:52.039Z",
+    "bytes": 13176
+  },
+  "silver/Clear Quartz": {
+    "model": "gemini-2.5-flash-image",
+    "at": "2026-12-14T14:52:55.874Z",
+    "bytes": 11566
+  },
+  "silver/Chrysocolla": {
+    "model": "gemini-2.5-flash-image",
+    "at": "2026-12-14T14:52:56.893Z",
+    "bytes": 14654
+  },
+  "silver/Garnet": {
+    "model": "gemini-2.5-flash-image",
+    "at": "2026-12-14T14:52:57.615Z",
+    "bytes": 12662
+  },
+  "silver/Green Aventurine": {
+    "model": "gemini-2.5-flash-image",
+    "at": "2026-12-14T14:53:06.482Z",
+    "bytes": 12084
+  },
+  "silver/Golden Sheen Obsidian": {
+    "model": "gemini-2.5-flash-image",
+    "at": "2026-12-14T14:53:07.028Z",
+    "bytes": 13420
+  },
+  "silver/Howlite": {
+    "model": "gemini-2.5-flash-image",
+    "at": "2026-12-14T14:53:09.059Z",
+    "bytes": 10690
+  },
+  "silver/Jade": {
+    "model": "gemini-2.5-flash-image",
+    "at": "2026-12-14T14:53:09.137Z",
+    "bytes": 9968
+  },
+  "silver/Kunzite": {
+    "model": "gemini-2.5-flash-image",
+    "at": "2026-12-14T14:53:15.658Z",
+    "bytes": 11248
+  },
+  "silver/Larimar": {
+    "model": "gemini-2.5-flash-image",
+    "at": "2026-12-14T14:53:18.955Z",
+    "bytes": 11822
+  },
+  "silver/Labradorite": {
+    "model": "gemini-2.5-flash-image",
+    "at": "2026-12-14T14:53:20.515Z",
+    "bytes": 14240
+  },
+  "silver/Lapis Lazuli": {
+    "model": "gemini-2.5-flash-image",
+    "at": "2026-12-14T14:53:21.323Z",
+    "bytes": 17818
+  },
+  "silver/Lepidolite": {
+    "model": "gemini-2.5-flash-image",
+    "at": "2026-12-14T14:53:24.970Z",
+    "bytes": 11710
+  },
+  "silver/Malachite": {
+    "model": "gemini-2.5-flash-image",
+    "at": "2026-12-14T14:53:27.544Z",
+    "bytes": 12762
+  },
+  "silver/Multi Fluorite": {
+    "model": "gemini-2.5-flash-image",
+    "at": "2026-12-14T14:53:31.010Z",
+    "bytes": 12790
+  },
+  "silver/Pyrite": {
+    "model": "gemini-2.5-flash-image",
+    "at": "2026-12-14T14:53:31.902Z",
+    "bytes": 14210
+  },
+  "silver/Moonstone": {
+    "model": "gemini-2.5-flash-image",
+    "at": "2026-12-14T14:53:35.055Z",
+    "bytes": 13104
+  },
+  "silver/Red Jasper": {
+    "model": "gemini-2.5-flash-image",
+    "at": "2026-12-14T14:53:37.100Z",
+    "bytes": 10602
+  },
+  "silver/Rose Quartz": {
+    "model": "gemini-2.5-flash-image",
+    "at": "2026-12-14T14:53:43.017Z",
+    "bytes": 11632
+  },
+  "silver/Rhodochrosite": {
+    "model": "gemini-2.5-flash-image",
+    "at": "2026-12-14T14:53:44.824Z",
+    "bytes": 11522
+  },
+  "silver/Selenite": {
+    "model": "gemini-2.5-flash-image",
+    "at": "2026-12-14T14:53:45.477Z",
+    "bytes": 11810
+  },
+  "silver/Sulemani Onyx": {
+    "model": "gemini-2.5-flash-image",
+    "at": "2026-12-14T14:53:46.845Z",
+    "bytes": 12358
+  },
+  "silver/Tiger Eye": {
+    "model": "gemini-2.5-flash-image",
+    "at": "2026-12-14T14:53:52.542Z",
+    "bytes": 12110
+  },
+  "tumbles/Amazonite": {
+    "model": "gemini-2.5-flash-image",
+    "at": "2026-12-14T14:53:56.391Z",
+    "bytes": 10154
+  },
+  "tumbles/Angelite": {
+    "model": "gemini-2.5-flash-image",
+    "at": "2026-12-14T14:53:56.404Z",
+    "bytes": 7822
+  },
+  "tumbles/Aquamarine": {
+    "model": "gemini-2.5-flash-image",
+    "at": "2026-12-14T14:53:58.084Z",
+    "bytes": 6528
+  },
+  "tumbles/Black Obsidian": {
+    "model": "gemini-2.5-flash-image",
+    "at": "2026-12-14T14:54:02.672Z",
+    "bytes": 10022
+  },
+  "tumbles/Blue Apatite": {
+    "model": "gemini-2.5-flash-image",
+    "at": "2026-12-14T14:54:08.974Z",
+    "bytes": 9992
+  },
+  "tumbles/Black Tourmaline": {
+    "model": "gemini-2.5-flash-image",
+    "at": "2026-12-14T14:54:09.365Z",
+    "bytes": 14742
+  },
+  "tumbles/Bloodstone": {
+    "model": "gemini-2.5-flash-image",
+    "at": "2026-12-14T14:54:09.745Z",
+    "bytes": 14762
+  },
+  "tumbles/Blue Lace Agate": {
+    "model": "gemini-2.5-flash-image",
+    "at": "2026-12-14T14:54:13.220Z",
+    "bytes": 6570
+  },
+  "tumbles/Chrysocolla": {
+    "model": "gemini-2.5-flash-image",
+    "at": "2026-12-14T14:54:19.152Z",
+    "bytes": 9334
+  },
+  "tumbles/Botswana Agate": {
+    "model": "gemini-2.5-flash-image",
+    "at": "2026-12-14T14:54:21.213Z",
+    "bytes": 7672
+  },
+  "tumbles/Elite Shungite": {
+    "model": "gemini-2.5-flash-image",
+    "at": "2026-12-14T14:54:21.702Z",
+    "bytes": 18316
+  },
+  "tumbles/Garnet": {
+    "model": "gemini-2.5-flash-image",
+    "at": "2026-12-14T14:54:22.829Z",
+    "bytes": 11852
+  },
+  "tumbles/Golden Sheen Obsidian": {
+    "model": "gemini-2.5-flash-image",
+    "at": "2026-12-14T14:54:28.796Z",
+    "bytes": 15488
+  },
+  "tumbles/Green Aventurine": {
+    "model": "gemini-2.5-flash-image",
+    "at": "2026-12-14T14:54:29.797Z",
+    "bytes": 8644
+  },
+  "tumbles/Hematite": {
+    "model": "gemini-2.5-flash-image",
+    "at": "2026-12-14T14:54:31.133Z",
+    "bytes": 10056
+  },
+  "tumbles/Jade": {
+    "model": "gemini-2.5-flash-image",
+    "at": "2026-12-14T14:54:35.124Z",
+    "bytes": 8590
+  },
+  "tumbles/Lepidolite": {
+    "model": "gemini-2.5-flash-image",
+    "at": "2026-12-14T14:54:38.272Z",
+    "bytes": 11494
+  },
+  "tumbles/Kunzite": {
+    "model": "gemini-2.5-flash-image",
+    "at": "2026-12-14T14:54:38.916Z",
+    "bytes": 7068
+  },
+  "tumbles/Malachite": {
+    "model": "gemini-2.5-flash-image",
+    "at": "2026-12-14T14:54:40.322Z",
+    "bytes": 9514
+  },
+  "tumbles/Moss Agate": {
+    "model": "gemini-2.5-flash-image",
+    "at": "2026-12-14T14:54:45.143Z",
+    "bytes": 10892
+  },
+  "tumbles/Multi Fluorite": {
+    "model": "gemini-2.5-flash-image",
+    "at": "2026-12-14T14:54:48.598Z",
+    "bytes": 9958
+  },
+  "tumbles/Red Amber": {
+    "model": "gemini-2.5-flash-image",
+    "at": "2026-12-14T14:54:51.172Z",
+    "bytes": 12074
+  },
+  "tumbles/Pink Rhodonite": {
+    "model": "gemini-2.5-flash-image",
+    "at": "2026-12-14T14:54:52.023Z",
+    "bytes": 11916
+  },
+  "tumbles/Rhodonite": {
+    "model": "gemini-2.5-flash-image",
+    "at": "2026-12-14T14:54:55.054Z",
+    "bytes": 10790
+  },
+  "tumbles/Smoky Quartz": {
+    "model": "gemini-2.5-flash-image",
+    "at": "2026-12-14T14:55:00.304Z",
+    "bytes": 10890
+  },
+  "tumbles/Sodalite": {
+    "model": "gemini-2.5-flash-image",
+    "at": "2026-12-14T14:55:01.448Z",
+    "bytes": 10516
+  },
+  "tumbles/Serpentine": {
+    "model": "gemini-2.5-flash-image",
+    "at": "2026-12-14T14:55:02.145Z",
+    "bytes": 8670
+  },
+  "tumbles/Sulemani Onyx": {
+    "model": "gemini-2.5-flash-image",
+    "at": "2026-12-14T14:55:04.411Z",
+    "bytes": 9278
+  },
+  "tumbles/Tiger Eye": {
+    "model": "gemini-2.5-flash-image",
+    "at": "2026-12-14T14:55:11.629Z",
+    "bytes": 11416
+  },
+  "tumbles/Unakite": {
+    "model": "gemini-2.5-flash-image",
+    "at": "2026-12-14T14:55:12.756Z",
+    "bytes": 12560
+  },
+  "tumbles/Sunstone": {
+    "model": "gemini-2.5-flash-image",
+    "at": "2026-12-14T14:55:13.941Z",
+    "bytes": 8768
+  },
+  "spheres/Black Obsidian": {
+    "model": "gemini-2.5-flash-image",
+    "at": "2026-12-14T14:55:14.204Z",
+    "bytes": 10150
+  },
+  "spheres/Chrysocolla": {
+    "model": "gemini-2.5-flash-image",
+    "at": "2026-12-14T14:55:23.222Z",
+    "bytes": 12486
+  },
+  "spheres/Black Tourmaline": {
+    "model": "gemini-2.5-flash-image",
+    "at": "2026-12-14T14:55:23.423Z",
+    "bytes": 10924
+  },
+  "spheres/Hematite": {
+    "model": "gemini-2.5-flash-image",
+    "at": "2026-12-14T14:55:24.605Z",
+    "bytes": 8324
+  },
+  "spheres/Green Aventurine": {
+    "model": "gemini-2.5-flash-image",
+    "at": "2026-12-14T14:55:26.163Z",
+    "bytes": 9726
+  },
+  "spheres/Moss Agate": {
+    "model": "gemini-2.5-flash-image",
+    "at": "2026-12-14T14:55:34.976Z",
+    "bytes": 11470
+  },
+  "spheres/Jade": {
+    "model": "gemini-2.5-flash-image",
+    "at": "2026-12-14T14:55:36.657Z",
+    "bytes": 10438
+  },
+  "spheres/Rhodonite": {
+    "model": "gemini-2.5-flash-image",
+    "at": "2026-12-14T14:55:37.269Z",
+    "bytes": 12652
+  },
+  "spheres/Pink Rhodonite": {
+    "model": "gemini-2.5-flash-image",
+    "at": "2026-12-14T14:55:38.558Z",
+    "bytes": 11074
+  },
+  "spheres/Sodalite": {
+    "model": "gemini-2.5-flash-image",
+    "at": "2026-12-14T14:55:45.612Z",
+    "bytes": 17448
+  },
+  "spheres/Sunstone": {
+    "model": "gemini-2.5-flash-image",
+    "at": "2026-12-14T14:55:47.628Z",
+    "bytes": 11162
+  },
+  "spheres/Tiger Eye": {
+    "model": "gemini-2.5-flash-image",
+    "at": "2026-12-14T14:55:48.236Z",
+    "bytes": 10294
+  }
+}

@@ -1,12 +1,13 @@
+// Load .env FIRST, as a side-effect import, so env vars are available when
+// other modules (e.g. ./auth.js) read process.env at import time.
+import 'dotenv/config';
 import express from 'express';
 import cors from 'cors';
 import crypto from 'crypto';
 import path from 'path';
 import { fileURLToPath } from 'url';
 import Razorpay from 'razorpay';
-import dotenv from 'dotenv';
-
-dotenv.config();
+import authRouter from './auth.js';
 
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
@@ -38,6 +39,9 @@ const razorpay =
 app.get('/api/health', (req, res) => {
   res.json({ status: 'ok', razorpay: Boolean(razorpay) });
 });
+
+// Authentication routes (signup / login / google / me)
+app.use('/api/auth', authRouter);
 
 // Expose the PUBLIC key id to the frontend (never the secret)
 app.get('/api/razorpay-key', (req, res) => {

@@ -10,12 +10,17 @@
     "build": "vite build",
     "start": "node server/index.js",
     "preview": "vite preview",
+    "images:gemini": "node scripts/generate_gemini_images.js",
     "lint": "eslint src --ext js,jsx"
   },
   "dependencies": {
+    "@react-oauth/google": "^0.13.5",
+    "bcryptjs": "^3.0.3",
     "cors": "^2.8.6",
     "dotenv": "^17.4.2",
     "express": "^5.2.1",
+    "google-auth-library": "^10.7.0",
+    "jsonwebtoken": "^9.0.3",
     "razorpay": "^2.9.6",
     "react": "^18.2.0",
     "react-dom": "^18.2.0",
@@ -26,6 +31,7 @@
     "@types/react": "^18.2.43",
     "@types/react-dom": "^18.2.17",
     "@vitejs/plugin-react": "^4.2.1",
+    "sharp": "^0.35.6",
     "vite": "^5.0.8"
   }
 }

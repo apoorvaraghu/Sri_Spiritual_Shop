@@ -1,0 +1,1207 @@
+[
+  {
+    "slug": "7 Chakra",
+    "name": "7 Chakra",
+    "theme": "Balance + Alignment",
+    "benefits": [
+      "Brings balance to work, money and relationships",
+      "Supports steady energy and emotional stability",
+      "Aligns and balances all seven chakras"
+    ],
+    "chakra": "All Seven Chakras",
+    "origin": "Mixed gemstones: India, Brazil, Madagascar",
+    "prices": {
+      "bracelets": 900,
+      "mala": 2400
+    }
+  },
+  {
+    "slug": "African Turquoise",
+    "name": "African Turquoise",
+    "theme": "Growth + Renewal",
+    "benefits": [
+      "Encourages fresh starts in career and finances",
+      "Builds patience and confidence to pursue goals",
+      "Supports personal growth and spiritual renewal"
+    ],
+    "chakra": "Heart, Throat",
+    "origin": "Tanzania, Kenya",
+    "prices": {
+      "bracelets": 2200,
+      "silver": 4000
+    }
+  },
+  {
+    "slug": "Amazonite",
+    "name": "Amazonite",
+    "theme": "Luck + Calm",
+    "benefits": [
+      "Helps you speak up confidently at work and home",
+      "Attracts luck in money, deals and new ventures",
+      "Calms anxiety and soothes emotional stress"
+    ],
+    "chakra": "Heart, Throat",
+    "origin": "Brazil, United States, Russia",
+    "prices": {
+      "tumbles": 200,
+      "bracelets": 2200,
+      "mala": 9000,
+      "silver": 4000
+    }
+  },
+  {
+    "slug": "Amethyst",
+    "name": "Amethyst",
+    "theme": "Calm + Intuition",
+    "benefits": [
+      "Improves focus and decision-making for work",
+      "Promotes restful sleep and a calm mind",
+      "Deepens meditation, intuition and spiritual awareness"
+    ],
+    "chakra": "Third Eye, Crown",
+    "origin": "Brazil, Uruguay, Zambia, South Africa",
+    "prices": {
+      "tumbles": 200,
+      "bracelets": 800,
+      "mala": 4000,
+      "spheres": 7000,
+      "silver": 4000
+    }
+  },
+  {
+    "slug": "Angel Aura Quartz",
+    "name": "Angel Aura Quartz",
+    "theme": "Joy + Higher Guidance",
+    "benefits": [
+      "Uplifts mood and sparks creative ideas",
+      "Brings positivity to relationships and social life",
+      "Connects you to higher guidance and inner peace"
+    ],
+    "chakra": "Crown",
+    "origin": "Brazil, Madagascar, United States (treated quartz)",
+    "prices": {
+      "bracelets": 800
+    }
+  },
+  {
+    "slug": "Angelite",
+    "name": "Angelite",
+    "theme": "Peace + Communication",
+    "benefits": [
+      "Supports calm, clear communication at work",
+      "Eases stress, tension and restless thoughts",
+      "Strengthens spiritual connection and inner peace"
+    ],
+    "chakra": "Throat, Crown",
+    "origin": "Peru",
+    "prices": {
+      "tumbles": 400,
+      "bracelets": 2200,
+      "mala": 9000,
+      "silver": 4000
+    }
+  },
+  {
+    "slug": "Aquamarine",
+    "name": "Aquamarine",
+    "theme": "Courage + Calm",
+    "benefits": [
+      "Brings calm confidence in meetings and public speaking",
+      "Soothes anger, fear and emotional overwhelm",
+      "Encourages courage, truth and spiritual clarity"
+    ],
+    "chakra": "Throat",
+    "origin": "Brazil, Pakistan, Mozambique, Madagascar, Nigeria",
+    "prices": {
+      "tumbles": 200,
+      "bracelets": 2200,
+      "mala": 9000
+    }
+  },
+  {
+    "slug": "Black Jet",
+    "name": "Black Jet",
+    "theme": "Protection + Grounding",
+    "benefits": [
+      "Guards your finances and business from losses",
+      "Shields against negative energy and envy",
+      "Supports grounding during grief and change"
+    ],
+    "chakra": "Root",
+    "origin": "United Kingdom, Spain, France, Turkey",
+    "prices": {
+      "bracelets": 800
+    }
+  },
+  {
+    "slug": "Black Obsidian",
+    "name": "Black Obsidian",
+    "theme": "Protection + Release",
+    "benefits": [
+      "Protects your home and work from negativity",
+      "Helps you cut ties with unhealthy habits",
+      "Grounds scattered energy and releases emotional blocks"
+    ],
+    "chakra": "Root",
+    "origin": "Iceland, United States, Mexico, Indonesia",
+    "prices": {
+      "tumbles": 200,
+      "bracelets": 800,
+      "mala": 3000,
+      "spheres": 7000,
+      "silver": 4000
+    }
+  },
+  {
+    "slug": "Black Tourmaline",
+    "name": "Black Tourmaline",
+    "theme": "Protection + Grounding",
+    "benefits": [
+      "Protects home and workplace from negative energy",
+      "Reduces stress and screen fatigue",
+      "Grounds your energy and builds a strong aura"
+    ],
+    "chakra": "Root",
+    "origin": "Brazil, Pakistan, Afghanistan, Madagascar, Mozambique",
+    "prices": {
+      "tumbles": 200,
+      "bracelets": 800,
+      "mala": 4000,
+      "spheres": 6000,
+      "silver": 4000
+    }
+  },
+  {
+    "slug": "Bloodstone",
+    "name": "Bloodstone",
+    "theme": "Courage + Vitality",
+    "benefits": [
+      "Boosts courage, stamina and drive at work",
+      "Supports steady prosperity and business growth",
+      "Grounds and revitalises body and spirit"
+    ],
+    "chakra": "Root, Heart",
+    "origin": "India, Brazil, Australia, South Africa",
+    "prices": {
+      "tumbles": 200,
+      "bracelets": 800,
+      "mala": 3000,
+      "silver": 4000
+    }
+  },
+  {
+    "slug": "Blue Apatite",
+    "name": "Blue Apatite",
+    "theme": "Motivation + Clarity",
+    "benefits": [
+      "Boosts motivation to hit targets and goals",
+      "Supports healthy habits and self-discipline",
+      "Sharpens intuition and inner clarity"
+    ],
+    "chakra": "Throat, Third Eye",
+    "origin": "Brazil, Madagascar, Mexico, Canada",
+    "prices": {
+      "tumbles": 200,
+      "bracelets": 2200,
+      "mala": 9000
+    }
+  },
+  {
+    "slug": "Blue Lace Agate",
+    "name": "Blue Lace Agate",
+    "theme": "Calm + Expression",
+    "benefits": [
+      "Helps you express yourself calmly and clearly",
+      "Eases anxiety, anger and nervous tension",
+      "Brings peace of mind and gentle spiritual calm"
+    ],
+    "chakra": "Throat",
+    "origin": "South Africa, Namibia",
+    "prices": {
+      "tumbles": 400,
+      "bracelets": 2200,
+      "mala": 10000,
+      "silver": 4000
+    }
+  },
+  {
+    "slug": "Botswana Agate",
+    "name": "Botswana Agate",
+    "theme": "Comfort + Strength",
+    "benefits": [
+      "Supports clear thinking under pressure",
+      "Brings comfort during change and loss",
+      "Grounds your energy and nurtures inner strength"
+    ],
+    "chakra": "Root",
+    "origin": "Botswana",
+    "prices": {
+      "tumbles": 600,
+      "bracelets": 2200
+    }
+  },
+  {
+    "slug": "Bronzite",
+    "name": "Bronzite",
+    "theme": "Confidence + Protection",
+    "benefits": [
+      "Builds self-confidence and decisiveness",
+      "Protects against negativity and ill wishes",
+      "Grounds you and restores inner balance"
+    ],
+    "chakra": "Root, Solar Plexus",
+    "origin": "Austria, Germany, United States, Brazil",
+    "prices": {
+      "bracelets": 2200
+    }
+  },
+  {
+    "slug": "Carnelian",
+    "name": "Carnelian",
+    "theme": "Motivation + Courage",
+    "benefits": [
+      "Fuels motivation, ambition and career success",
+      "Boosts confidence, creativity and passion",
+      "Energises the body and awakens vitality"
+    ],
+    "chakra": "Sacral",
+    "origin": "India, Brazil, Uruguay, Madagascar",
+    "prices": {
+      "tumbles": 200,
+      "bracelets": 800,
+      "mala": 3000,
+      "silver": 4000
+    }
+  },
+  {
+    "slug": "Cat's Eye",
+    "name": "Cat's Eye",
+    "theme": "Protection + Focus",
+    "benefits": [
+      "Protects wealth and guards against financial loss",
+      "Sharpens focus and quick decision-making",
+      "Shields against the evil eye and negative energy"
+    ],
+    "chakra": "Root, Solar Plexus",
+    "origin": "India, Sri Lanka, Brazil",
+    "prices": {
+      "bracelets": 1200,
+      "mala": 7000
+    }
+  },
+  {
+    "slug": "Chrysocolla",
+    "name": "Chrysocolla",
+    "theme": "Communication + Calm",
+    "benefits": [
+      "Improves communication and teaching ability",
+      "Calms emotions and eases stress",
+      "Nurtures feminine energy and inner wisdom"
+    ],
+    "chakra": "Heart, Throat",
+    "origin": "Democratic Republic of the Congo, United States, Chile, Mexico",
+    "prices": {
+      "tumbles": 800,
+      "bracelets": 2200,
+      "mala": 9000,
+      "spheres": 16000,
+      "silver": 4000
+    }
+  },
+  {
+    "slug": "Chrysoprase",
+    "name": "Chrysoprase",
+    "theme": "Joy + Abundance",
+    "benefits": [
+      "Attracts prosperity and new opportunities",
+      "Builds optimism and emotional confidence",
+      "Opens the heart to love and forgiveness"
+    ],
+    "chakra": "Heart",
+    "origin": "Australia, Brazil, Tanzania, Poland",
+    "prices": {
+      "bracelets": 2200
+    }
+  },
+  {
+    "slug": "Citrine",
+    "name": "Citrine",
+    "theme": "Abundance + Confidence",
+    "benefits": [
+      "Attracts wealth, abundance and prosperity",
+      "Boosts confidence for business and career moves",
+      "Clears negativity and lifts your mood"
+    ],
+    "chakra": "Sacral, Solar Plexus",
+    "origin": "Brazil, Madagascar, Zambia, Tanzania, Democratic Republic of the Congo",
+    "prices": {
+      "tumbles": 400,
+      "bracelets": 1000,
+      "mala": 4000,
+      "silver": 4000
+    }
+  },
+  {
+    "slug": "Clear Quartz",
+    "name": "Clear Quartz",
+    "theme": "Clarity + Amplification",
+    "benefits": [
+      "Sharpens focus, memory and clarity for goals",
+      "Amplifies the energy of your intentions",
+      "Cleanses your aura and raises spiritual energy"
+    ],
+    "chakra": "All Seven Chakras",
+    "origin": "Brazil, Madagascar, United States, India",
+    "prices": {
+      "tumbles": 200,
+      "bracelets": 800,
+      "mala": 3000,
+      "spheres": 18000
+    }
+  },
+  {
+    "slug": "Elite Shungite",
+    "name": "Elite Shungite",
+    "theme": "Purification + Protection",
+    "benefits": [
+      "Shields you from gadget and EMF exposure",
+      "Detoxifies negative energy from your space",
+      "Grounds and purifies body, mind and spirit"
+    ],
+    "chakra": "Root",
+    "origin": "Russia",
+    "prices": {
+      "tumbles": 800,
+      "bracelets": 2200
+    }
+  },
+  {
+    "slug": "Fire Agate",
+    "name": "Fire Agate",
+    "theme": "Passion + Drive",
+    "benefits": [
+      "Ignites drive, courage and action on goals",
+      "Supports passion and vitality in relationships",
+      "Protects your energy and awakens inner fire"
+    ],
+    "chakra": "Root, Sacral",
+    "origin": "Mexico, United States",
+    "prices": {
+      "bracelets": 2200,
+      "mala": 9000
+    }
+  },
+  {
+    "slug": "Garnet",
+    "name": "Garnet",
+    "theme": "Passion + Commitment",
+    "benefits": [
+      "Boosts passion, energy and commitment",
+      "Supports success in business and relationships",
+      "Grounds and revitalises your life force"
+    ],
+    "chakra": "Root",
+    "origin": "India, Brazil, Madagascar, Tanzania, Sri Lanka",
+    "prices": {
+      "tumbles": 200,
+      "bracelets": 1000,
+      "mala": 4000,
+      "silver": 4000
+    }
+  },
+  {
+    "slug": "Golden Sheen Obsidian",
+    "name": "Golden Sheen Obsidian",
+    "theme": "Leadership + Insight",
+    "benefits": [
+      "Supports confident leadership and decisions",
+      "Protects against negativity and self-doubt",
+      "Aids self-reflection and spiritual insight"
+    ],
+    "chakra": "Root, Solar Plexus",
+    "origin": "Mexico, United States",
+    "prices": {
+      "tumbles": 200,
+      "bracelets": 800,
+      "mala": 3000,
+      "silver": 4000
+    }
+  },
+  {
+    "slug": "Green Aventurine",
+    "name": "Green Aventurine",
+    "theme": "Luck + Opportunity",
+    "benefits": [
+      "Attracts luck in money, career and opportunities",
+      "Builds optimism and confidence to take chances",
+      "Soothes the heart and brings emotional calm"
+    ],
+    "chakra": "Heart",
+    "origin": "India, Brazil, Russia, China",
+    "prices": {
+      "tumbles": 200,
+      "bracelets": 800,
+      "mala": 3000,
+      "spheres": 6000,
+      "silver": 4000
+    }
+  },
+  {
+    "slug": "Hematite",
+    "name": "Hematite",
+    "theme": "Focus + Grounding",
+    "benefits": [
+      "Improves focus, concentration and willpower",
+      "Absorbs stress and negative energy",
+      "Grounds and stabilises your mind and body"
+    ],
+    "chakra": "Root",
+    "origin": "Brazil, South Africa, India, United States",
+    "prices": {
+      "tumbles": 200,
+      "bracelets": 800,
+      "mala": 2400,
+      "spheres": 6000
+    }
+  },
+  {
+    "slug": "Herkimer Diamond",
+    "name": "Herkimer Diamond",
+    "theme": "Clarity + Attunement",
+    "benefits": [
+      "Brings clarity and fresh energy to your goals",
+      "Supports vivid dreams and creative ideas",
+      "Amplifies spiritual awareness and attunement"
+    ],
+    "chakra": "Third Eye, Crown",
+    "origin": "United States (New York)",
+    "prices": {
+      "bracelets": 2200
+    }
+  },
+  {
+    "slug": "Howlite",
+    "name": "Howlite",
+    "theme": "Patience + Calm",
+    "benefits": [
+      "Calms anger, impatience and stress",
+      "Supports restful sleep and a quiet mind",
+      "Encourages patience and spiritual awareness"
+    ],
+    "chakra": "Crown",
+    "origin": "United States, Canada, Germany",
+    "prices": {
+      "tumbles": 200,
+      "bracelets": 800,
+      "mala": 3000,
+      "spheres": 6000
+    }
+  },
+  {
+    "slug": "Iolite",
+    "name": "Iolite",
+    "theme": "Vision + Intuition",
+    "benefits": [
+      "Helps manage money and clear debts wisely",
+      "Sharpens vision and planning for the future",
+      "Enhances intuition and inner guidance"
+    ],
+    "chakra": "Third Eye, Crown",
+    "origin": "India, Sri Lanka, Madagascar, Brazil",
+    "prices": {
+      "bracelets": 2200
+    }
+  },
+  {
+    "slug": "Jade",
+    "name": "Jade",
+    "theme": "Prosperity + Harmony",
+    "benefits": [
+      "Attracts luck, prosperity and good fortune",
+      "Supports harmony in relationships and family",
+      "Brings serenity, balance and inner wisdom"
+    ],
+    "chakra": "Heart",
+    "origin": "Myanmar, China, Canada, Russia, New Zealand",
+    "prices": {
+      "tumbles": 200,
+      "bracelets": 800,
+      "mala": 3000,
+      "spheres": 6000,
+      "silver": 4000
+    }
+  },
+  {
+    "slug": "Kunzite",
+    "name": "Kunzite",
+    "theme": "Love + Compassion",
+    "benefits": [
+      "Opens the heart to love and connection",
+      "Eases stress and emotional burdens",
+      "Raises spiritual awareness through compassion"
+    ],
+    "chakra": "Heart",
+    "origin": "Brazil, Afghanistan, Madagascar, United States",
+    "prices": {
+      "tumbles": 800,
+      "bracelets": 2200,
+      "mala": 10000,
+      "silver": 4000
+    }
+  },
+  {
+    "slug": "Kyanite",
+    "name": "Kyanite",
+    "theme": "Expression + Alignment",
+    "benefits": [
+      "Improves communication and self-expression",
+      "Supports calm, clear decision-making",
+      "Aligns the chakras and balances energy"
+    ],
+    "chakra": "Throat, Third Eye",
+    "origin": "Nepal, India, Brazil, Tanzania, Kenya",
+    "prices": {
+      "bracelets": 2200,
+      "mala": 9000
+    }
+  },
+  {
+    "slug": "Labradorite",
+    "name": "Labradorite",
+    "theme": "Transformation + Intuition",
+    "benefits": [
+      "Supports new beginnings and bold career moves",
+      "Protects your energy from stress and drain",
+      "Awakens intuition and spiritual transformation"
+    ],
+    "chakra": "Throat, Third Eye",
+    "origin": "Madagascar, Finland, Canada, Russia",
+    "prices": {
+      "tumbles": 200,
+      "bracelets": 2200,
+      "spheres": 7000,
+      "silver": 4000
+    }
+  },
+  {
+    "slug": "Lapis Lazuli",
+    "name": "Lapis Lazuli",
+    "theme": "Wisdom + Truth",
+    "benefits": [
+      "Boosts wisdom, confidence and leadership",
+      "Supports honest communication in relationships",
+      "Opens the third eye and deepens intuition"
+    ],
+    "chakra": "Throat, Third Eye",
+    "origin": "Afghanistan, Pakistan, Tajikistan, Chile",
+    "prices": {
+      "tumbles": 200,
+      "bracelets": 1000,
+      "mala": 4000,
+      "spheres": 10000,
+      "silver": 4000
+    }
+  },
+  {
+    "slug": "Larimar",
+    "name": "Larimar",
+    "theme": "Serenity + Connection",
+    "benefits": [
+      "Soothes stress and brings calm to daily life",
+      "Supports healthy relationships and communication",
+      "Connects you with inner peace and feminine energy"
+    ],
+    "chakra": "Heart, Throat",
+    "origin": "Dominican Republic",
+    "prices": {
+      "bracelets": 7000,
+      "silver": 4000
+    }
+  },
+  {
+    "slug": "Larvikite",
+    "name": "Larvikite",
+    "theme": "Grounding + Insight",
+    "benefits": [
+      "Supports clear thinking and practical decisions",
+      "Protects against negative energy",
+      "Grounds you and enhances spiritual insight"
+    ],
+    "chakra": "Root, Third Eye",
+    "origin": "Norway",
+    "prices": {
+      "bracelets": 800,
+      "mala": 3000
+    }
+  },
+  {
+    "slug": "Lava",
+    "name": "Lava",
+    "theme": "Strength + Rebirth",
+    "benefits": [
+      "Builds strength and courage for challenges",
+      "Grounds and stabilises through life changes",
+      "Connects you to earth energy and rebirth"
+    ],
+    "chakra": "Root",
+    "origin": "Iceland, Italy, Indonesia, Mexico, India",
+    "prices": {
+      "bracelets": 600,
+      "mala": 2400
+    }
+  },
+  {
+    "slug": "Lepidolite",
+    "name": "Lepidolite",
+    "theme": "Calm + Balance",
+    "benefits": [
+      "Eases anxiety, stress and mood swings",
+      "Supports calm through life transitions",
+      "Brings emotional balance and deep relaxation"
+    ],
+    "chakra": "Heart, Crown",
+    "origin": "Brazil, United States, Madagascar, Canada",
+    "prices": {
+      "tumbles": 400,
+      "bracelets": 2200,
+      "mala": 9000,
+      "silver": 4000
+    }
+  },
+  {
+    "slug": "Malachite",
+    "name": "Malachite",
+    "theme": "Transformation + Protection",
+    "benefits": [
+      "Protects finances and business from setbacks",
+      "Supports positive change and transformation",
+      "Absorbs negative energy and heals the heart"
+    ],
+    "chakra": "Heart",
+    "origin": "Democratic Republic of the Congo, Zambia, Australia, United States",
+    "prices": {
+      "tumbles": 600,
+      "bracelets": 2200,
+      "mala": 1000,
+      "silver": 4000
+    }
+  },
+  {
+    "slug": "Morganite",
+    "name": "Morganite",
+    "theme": "Love + Self-Worth",
+    "benefits": [
+      "Attracts love and strengthens relationships",
+      "Builds self-worth and emotional confidence",
+      "Opens the heart to compassion and healing"
+    ],
+    "chakra": "Heart",
+    "origin": "Brazil, Madagascar, United States, Afghanistan",
+    "prices": {
+      "bracelets": 1200,
+      "mala": 7000
+    }
+  },
+  {
+    "slug": "Moss Agate",
+    "name": "Moss Agate",
+    "theme": "Growth + New Beginnings",
+    "benefits": [
+      "Attracts abundance and steady growth",
+      "Supports new beginnings and fresh starts",
+      "Connects you to nature and emotional balance"
+    ],
+    "chakra": "Heart",
+    "origin": "Brazil, Uruguay, India, United States, Madagascar",
+    "prices": {
+      "tumbles": 200,
+      "bracelets": 800,
+      "mala": 2400,
+      "spheres": 6000
+    }
+  },
+  {
+    "slug": "Mother of Pearl",
+    "name": "Mother of Pearl",
+    "theme": "Prosperity + Grace",
+    "benefits": [
+      "Attracts prosperity and protects wealth",
+      "Brings calm and grace to relationships",
+      "Nurtures intuition and gentle feminine energy"
+    ],
+    "chakra": "Third Eye, Crown",
+    "origin": "Philippines, Indonesia, Australia, India, Japan",
+    "prices": {
+      "bracelets": 3000
+    }
+  },
+  {
+    "slug": "Multi Fluorite",
+    "name": "Multi Fluorite",
+    "theme": "Focus + Clarity",
+    "benefits": [
+      "Improves focus, learning and organisation",
+      "Clears mental clutter and confusion",
+      "Balances energy and supports spiritual clarity"
+    ],
+    "chakra": "Heart, Third Eye",
+    "origin": "China, Mexico, United States, Argentina",
+    "prices": {
+      "tumbles": 200,
+      "bracelets": 800,
+      "mala": 3000,
+      "silver": 4000
+    }
+  },
+  {
+    "slug": "Multi Tourmaline",
+    "name": "Multi Tourmaline",
+    "theme": "Balance + Creativity",
+    "benefits": [
+      "Balances work, love and personal life",
+      "Boosts creativity and positive outlook",
+      "Harmonises all chakras and protects energy"
+    ],
+    "chakra": "All Seven Chakras",
+    "origin": "Brazil, Afghanistan, Pakistan, Madagascar",
+    "prices": {
+      "bracelets": 2200
+    }
+  },
+  {
+    "slug": "Peridot",
+    "name": "Peridot",
+    "theme": "Prosperity + Positivity",
+    "benefits": [
+      "Attracts wealth, success and good fortune",
+      "Releases jealousy, guilt and stress",
+      "Brings positivity and heart healing"
+    ],
+    "chakra": "Solar Plexus, Heart",
+    "origin": "Pakistan, Myanmar, United States, China, Tanzania",
+    "prices": {
+      "bracelets": 5000
+    }
+  },
+  {
+    "slug": "Pink Rhodonite",
+    "name": "Pink Rhodonite",
+    "theme": "Forgiveness + Self-Love",
+    "benefits": [
+      "Supports forgiveness and healthy relationships",
+      "Builds emotional confidence and self-love",
+      "Heals the heart and balances emotions"
+    ],
+    "chakra": "Heart",
+    "origin": "Peru, Brazil, Spain, Australia",
+    "prices": {
+      "tumbles": 200,
+      "bracelets": 800,
+      "mala": 3000,
+      "spheres": 7000
+    }
+  },
+  {
+    "slug": "Pink Tourmaline",
+    "name": "Pink Tourmaline",
+    "theme": "Love + Compassion",
+    "benefits": [
+      "Attracts love and deepens relationships",
+      "Builds self-love and emotional security",
+      "Heals the heart and brings compassion"
+    ],
+    "chakra": "Heart",
+    "origin": "Brazil, Afghanistan, Mozambique, Madagascar, United States",
+    "prices": {
+      "bracelets": 2200
+    }
+  },
+  {
+    "slug": "Prehnite",
+    "name": "Prehnite",
+    "theme": "Preparation + Peace",
+    "benefits": [
+      "Helps you prepare and plan with clarity",
+      "Calms worry and nervous energy",
+      "Enhances intuition and inner knowing"
+    ],
+    "chakra": "Solar Plexus, Heart",
+    "origin": "Australia, South Africa, United States, Canada",
+    "prices": {
+      "bracelets": 2200
+    }
+  },
+  {
+    "slug": "Pyrite",
+    "name": "Pyrite",
+    "theme": "Wealth + Willpower",
+    "benefits": [
+      "Attracts money, wealth and business success",
+      "Boosts willpower, confidence and ambition",
+      "Shields against negative energy and envy"
+    ],
+    "chakra": "Solar Plexus",
+    "origin": "Spain, Peru, Italy, United States, China",
+    "prices": {
+      "tumbles": 400,
+      "bracelets": 800,
+      "mala": 3000,
+      "spheres": 9000,
+      "silver": 4000
+    }
+  },
+  {
+    "slug": "Moonstone",
+    "name": "Rainbow Moonstone",
+    "theme": "New Beginnings + Intuition",
+    "benefits": [
+      "Supports new beginnings and intuitive choices",
+      "Balances emotions and hormonal cycles",
+      "Enhances intuition and feminine energy"
+    ],
+    "chakra": "Third Eye, Crown",
+    "origin": "Sri Lanka, India, Madagascar, Tanzania",
+    "prices": {
+      "tumbles": 200,
+      "bracelets": 1000,
+      "mala": 4000,
+      "spheres": 7000,
+      "silver": 4000
+    }
+  },
+  {
+    "slug": "Red Amber",
+    "name": "Red Amber",
+    "theme": "Vitality + Warmth",
+    "benefits": [
+      "Supports vitality, energy and wellbeing",
+      "Brings warmth and positivity to relationships",
+      "Absorbs negative energy and uplifts the spirit"
+    ],
+    "chakra": "Sacral, Solar Plexus",
+    "origin": "Indonesia, Myanmar, Dominican Republic, Russia (amber sources)",
+    "prices": {
+      "tumbles": 1600,
+      "bracelets": 5000
+    }
+  },
+  {
+    "slug": "Red Coral",
+    "name": "Red Coral",
+    "theme": "Courage + Energy",
+    "benefits": [
+      "Boosts courage, energy and confidence",
+      "Supports career growth and leadership",
+      "Strengthens Mars energy and protects from negativity"
+    ],
+    "chakra": "Root",
+    "origin": "Italy, Japan, Taiwan, Philippines, Malaysia",
+    "prices": {
+      "bracelets": 5000
+    }
+  },
+  {
+    "slug": "Red Jasper",
+    "name": "Red Jasper",
+    "theme": "Stamina + Grounding",
+    "benefits": [
+      "Builds stamina, endurance and drive",
+      "Supports steady progress towards goals",
+      "Grounds and stabilises your energy"
+    ],
+    "chakra": "Root, Sacral",
+    "origin": "India, Brazil, Madagascar, United States, Australia",
+    "prices": {
+      "tumbles": 200,
+      "bracelets": 800,
+      "mala": 2400,
+      "spheres": 6000,
+      "silver": 4000
+    }
+  },
+  {
+    "slug": "Rhodochrosite",
+    "name": "Rhodochrosite",
+    "theme": "Love + Self-Worth",
+    "benefits": [
+      "Attracts love and deepens emotional bonds",
+      "Builds self-worth and emotional confidence",
+      "Heals the inner child and opens the heart"
+    ],
+    "chakra": "Heart",
+    "origin": "South Africa, Peru, Argentina, China",
+    "prices": {
+      "bracelets": 3000,
+      "silver": 4000
+    }
+  },
+  {
+    "slug": "Rhodonite",
+    "name": "Rhodonite",
+    "theme": "Love + Healing",
+    "benefits": [
+      "Supports forgiveness and healthy relationships",
+      "Builds emotional balance under pressure",
+      "Heals the heart and releases old wounds"
+    ],
+    "chakra": "Heart",
+    "origin": "Brazil, Russia, Australia, India",
+    "prices": {
+      "tumbles": 200,
+      "bracelets": 800,
+      "mala": 3000,
+      "spheres": 7000
+    }
+  },
+  {
+    "slug": "Rose Quartz",
+    "name": "Rose Quartz",
+    "theme": "Love + Self-Love",
+    "benefits": [
+      "Attracts love and strengthens relationships",
+      "Builds self-love and emotional confidence",
+      "Opens the heart chakra to compassion and peace"
+    ],
+    "chakra": "Heart",
+    "origin": "Brazil, Madagascar, India, South Africa",
+    "prices": {
+      "tumbles": 200,
+      "bracelets": 800,
+      "mala": 3000,
+      "spheres": 6000,
+      "silver": 4000
+    }
+  },
+  {
+    "slug": "Ruby",
+    "name": "Ruby",
+    "theme": "Passion + Success",
+    "benefits": [
+      "Boosts passion, confidence and leadership",
+      "Supports prosperity, status and success",
+      "Energises the heart and life force"
+    ],
+    "chakra": "Root, Heart",
+    "origin": "Myanmar, Mozambique, Sri Lanka, Madagascar, Tanzania",
+    "prices": {
+      "bracelets": 7000
+    }
+  },
+  {
+    "slug": "Rutilated Quartz",
+    "name": "Rutilated Quartz",
+    "theme": "Energy + Manifestation",
+    "benefits": [
+      "Boosts drive and focus on long-term goals",
+      "Lifts low moods and clears stagnant energy",
+      "Amplifies intentions and spiritual growth"
+    ],
+    "chakra": "Solar Plexus, Crown",
+    "origin": "Brazil, Madagascar",
+    "prices": {
+      "bracelets": 2200
+    }
+  },
+  {
+    "slug": "Sapphire",
+    "name": "Sapphire",
+    "theme": "Wisdom + Discipline",
+    "benefits": [
+      "Brings focus, discipline and career success",
+      "Supports wisdom and sound judgement",
+      "Deepens spiritual insight and protection"
+    ],
+    "chakra": "Throat, Third Eye",
+    "origin": "Sri Lanka, Madagascar, Myanmar, India, Australia",
+    "prices": {
+      "bracelets": 7000
+    }
+  },
+  {
+    "slug": "Selenite",
+    "name": "Selenite",
+    "theme": "Cleansing + Clarity",
+    "benefits": [
+      "Clears mental fog for sharper decisions",
+      "Cleanses your space and personal energy",
+      "Connects you with higher consciousness and peace"
+    ],
+    "chakra": "Crown",
+    "origin": "Mexico, United States, Morocco, Poland",
+    "prices": {
+      "tumbles": 400,
+      "bracelets": 1000,
+      "mala": 4000,
+      "silver": 4000
+    }
+  },
+  {
+    "slug": "Serpentine",
+    "name": "Serpentine",
+    "theme": "Transformation + Growth",
+    "benefits": [
+      "Supports personal growth and transformation",
+      "Helps release old patterns and fears",
+      "Awakens kundalini and spiritual energy"
+    ],
+    "chakra": "Heart",
+    "origin": "China, Peru, South Africa, Brazil, United States",
+    "prices": {
+      "tumbles": 200,
+      "bracelets": 800,
+      "mala": 3000
+    }
+  },
+  {
+    "slug": "Smoky Quartz",
+    "name": "Smoky Quartz",
+    "theme": "Grounding + Release",
+    "benefits": [
+      "Relieves stress and work pressure",
+      "Transforms negativity into positive action",
+      "Grounds and protects your energy"
+    ],
+    "chakra": "Root",
+    "origin": "Brazil, Madagascar, United States, Switzerland",
+    "prices": {
+      "tumbles": 400,
+      "bracelets": 1200,
+      "mala": 4000
+    }
+  },
+  {
+    "slug": "Sodalite",
+    "name": "Sodalite",
+    "theme": "Logic + Truth",
+    "benefits": [
+      "Improves logic, focus and communication",
+      "Calms panic and builds self-confidence",
+      "Enhances intuition and truth"
+    ],
+    "chakra": "Throat, Third Eye",
+    "origin": "Brazil, Canada, United States, Namibia",
+    "prices": {
+      "tumbles": 200,
+      "bracelets": 800,
+      "mala": 3000,
+      "spheres": 7000
+    }
+  },
+  {
+    "slug": "Strawberry Quartz",
+    "name": "Strawberry Quartz",
+    "theme": "Love + Joy",
+    "benefits": [
+      "Attracts love and joyful relationships",
+      "Boosts self-esteem and positivity",
+      "Opens the heart and raises your vibration"
+    ],
+    "chakra": "Heart",
+    "origin": "Brazil, Madagascar, United States",
+    "prices": {
+      "bracelets": 2200
+    }
+  },
+  {
+    "slug": "Sulemani Onyx",
+    "name": "Sulemani Onyx",
+    "theme": "Protection + Discipline",
+    "benefits": [
+      "Protects wealth and guards against losses",
+      "Builds focus, discipline and self-control",
+      "Shields against the evil eye and negativity"
+    ],
+    "chakra": "Root",
+    "origin": "India, Pakistan, Brazil, Uruguay",
+    "prices": {
+      "tumbles": 200,
+      "bracelets": 800,
+      "mala": 3000,
+      "silver": 4000
+    }
+  },
+  {
+    "slug": "Sunstone",
+    "name": "Sunstone",
+    "theme": "Confidence + Joy",
+    "benefits": [
+      "Boosts confidence, leadership and success",
+      "Brings optimism and joy to daily life",
+      "Energises and uplifts your spirit"
+    ],
+    "chakra": "Sacral, Solar Plexus",
+    "origin": "India, Tanzania, Norway, Canada, United States",
+    "prices": {
+      "tumbles": 200,
+      "bracelets": 1000,
+      "mala": 4000,
+      "spheres": 8000
+    }
+  },
+  {
+    "slug": "Super 7",
+    "name": "Super 7",
+    "theme": "Wellbeing + Awakening",
+    "benefits": [
+      "Supports overall wellbeing and balance",
+      "Boosts creativity and intuition",
+      "Amplifies spiritual growth and awareness"
+    ],
+    "chakra": "All Seven Chakras",
+    "origin": "Brazil",
+    "prices": {
+      "bracelets": 2200
+    }
+  },
+  {
+    "slug": "Tanzanite",
+    "name": "Tanzanite",
+    "theme": "Purpose + Spiritual Growth",
+    "benefits": [
+      "Helps you find your true calling and purpose",
+      "Calms an overactive, anxious mind",
+      "Accelerates spiritual growth and intuition"
+    ],
+    "chakra": "Third Eye, Crown",
+    "origin": "Tanzania",
+    "prices": {
+      "bracelets": 7000
+    }
+  },
+  {
+    "slug": "Tiger Eye",
+    "name": "Tiger Eye",
+    "theme": "Courage + Luck",
+    "benefits": [
+      "Brings courage and confidence for decisions",
+      "Attracts luck in money and business",
+      "Protects against negativity and the evil eye"
+    ],
+    "chakra": "Solar Plexus",
+    "origin": "South Africa, Namibia, Botswana, Zimbabwe, Australia",
+    "prices": {
+      "tumbles": 200,
+      "bracelets": 800,
+      "mala": 3000,
+      "spheres": 6000,
+      "silver": 4000
+    }
+  },
+  {
+    "slug": "Unakite",
+    "name": "Unakite",
+    "theme": "Harmony + Balance",
+    "benefits": [
+      "Supports healthy relationships and harmony",
+      "Helps release old habits and move forward",
+      "Balances emotions and spiritual growth"
+    ],
+    "chakra": "Heart",
+    "origin": "United States, Mexico, South Africa, Brazil",
+    "prices": {
+      "tumbles": 200,
+      "bracelets": 800,
+      "mala": 3000
+    }
+  }
+]
